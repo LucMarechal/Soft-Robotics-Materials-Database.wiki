@@ -7,3 +7,4 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
 
 
 ### Fabrication of the specimen
+![fab](https://github.com/LucMarechal/Private/blob/master/Soft Robotics Materials/Elastomer_Fabrication_Step.png)
