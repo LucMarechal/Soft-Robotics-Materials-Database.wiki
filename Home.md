@@ -32,6 +32,10 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
     <td><img src="https://user-images.githubusercontent.com/36209435/62319513-6b53d780-b49e-11e9-99ac-63b94bea67ce.png"></td>
     <td><B>Prof. Fernando Bello, PhD Biomed.Sys, BSc. EE</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br><br>Professor Fernando Bello is a computer scientist and engineer working at the intersection of medicine, education and technology. He is a Professor of Surgical Computing and Simulation Science at Imperial College London. He is involved in several simulation-based training programmes in the UK and abroad and is Academic Co-director of Imperial's MSc in Surgical Innovation</td>
   </tr>
+  <tr>
+    <td><img src="https://user-images.githubusercontent.com/36209435/62321194-61cc6e80-b4a2-11e9-99d6-8cd5f888c0a8.png"></td>
+    <td>Researchers are encouraged to contribute to the consolidation of this database of materials by applying the proposed set of methods.</td>
+  </tr>
 </table> 
 
 
