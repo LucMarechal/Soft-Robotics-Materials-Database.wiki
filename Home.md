@@ -9,8 +9,8 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
  <table style="width:100%">
   <tr>
     <td width="20%"><img src="https://user-images.githubusercontent.com/36209435/62291729-f0ba9600-b464-11e9-830c-dd631287d1a7.png"></td>
-    <td width="80%"><B>Dr. Luc Marechal</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR
-<br><br>Dr. Luc Marechal is an Assistant Professor of Robotics and Mechatronics at USMB, Polytech Annecy Chambéry and Honorary Research Fellow at Imperial College London. He has an extensive experience in Mechatronics and Medical devices design.</td>
+    <td width="80%"><B>Dr. Luc Marechal, PhD, Mres, M.Eng</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR
+<br><br>Dr. Luc Marechal is Assistant Professor of Robotics and Mechatronics at USMB, Polytech Annecy Chambéry and Honorary Research Fellow at Imperial College London. He has an extensive experience in Mechatronics and Medical devices design.</td>
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62291899-5dce2b80-b465-11e9-88a9-b274635e71ac.png"></td>
