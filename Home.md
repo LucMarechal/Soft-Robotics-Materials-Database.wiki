@@ -9,16 +9,16 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
  <table style="width:100%">
   <tr>
     <td width="20%"><img src="https://user-images.githubusercontent.com/36209435/62319107-8a9e3500-b49d-11e9-8571-57599f241067.png"></td>
-    <td width="80%"><B>Dr. Luc Marechal, Ph.D., Mres, M.Sc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR
+    <td width="80%"><B>Dr. Luc Marechal, PhD, Mres.Mechatronics, MSc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR
 <br><br>Dr. Luc Marechal is Assistant Professor of Robotics and Mechatronics at USMB, Polytech Annecy Chambéry and Honorary Research Fellow at Imperial College London. He has an extensive experience in Mechatronics and Medical devices design. He is now involved in Research for realistic medical learning simulators with soft robotics actuators.</td>
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62319170-ac97b780-b49d-11e9-83d3-4d44727ca9aa.png"></td>
-    <td><B>Prof. Pascale Balland, Ph.D., M.Sc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR</td>
+    <td><B>Prof. Pascale Balland, PhD, MSc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR</td>
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62319326-05ffe680-b49e-11e9-8a3c-b4a6dc7ddfdd.png"></td>
-    <td><B>Lukas Lindenroth</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Lab., London, UK</td>
+    <td><B>Lukas Lindenroth, PhD student, MSc.Robotics</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Lab., London, UK</td>
   </tr>
   <tr>
     <td><img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/26/Imperial_College_London_logo.svg/320px-Imperial_College_London_logo.svg.png"></td>
