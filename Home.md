@@ -17,7 +17,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62292113-e8168f80-b465-11e9-818c-1e9fa9ac0fe7.png"></td>
-    <td><B>Lukas Lindenroth</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Laboratory, London, UK</td>
+    <td><B>Lukas Lindenroth</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Lab., London, UK</td>
   </tr>
   <tr>
     <td><img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/26/Imperial_College_London_logo.svg/320px-Imperial_College_London_logo.svg.png"></td>
