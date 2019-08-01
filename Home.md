@@ -21,7 +21,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
   </tr>
   <tr>
     <td><img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/26/Imperial_College_London_logo.svg/320px-Imperial_College_London_logo.svg.png"></td>
-    <td><B>Fotis Petrou</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br>Fotis Petrou is an expert simulation and model developer in Surgery. He designs and produces highly realistic simulated models to cover the needs of The London General Surgical Skills Programme which offers practical lab-based training to senior surgical trainees. As a member of the Skills Team for the last 6 years I highly contributed to the production of more than 3000 surgical models & replaceable components.</td>
+    <td><B>Fotis Petrou</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br>Fotis Petrou is an expert simulation and model developer in Surgery. He designs and produces highly realistic simulated models to cover the needs of The London General Surgical Skills Programme which offers practical lab-based training to senior surgical trainees. As a member of the Skills Team for the last 6 years he highly contributed to the production of more than 3000 surgical models & replaceable components.</td>
   </tr>
   <tr>
     <td><img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/26/Imperial_College_London_logo.svg/320px-Imperial_College_London_logo.svg.png"></td>
