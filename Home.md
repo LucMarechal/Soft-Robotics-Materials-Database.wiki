@@ -41,7 +41,7 @@ This work was initially supported by Cancer Research UK (CRUK) [Award Reference:
 <p style="text-align:center;"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/4/43/Cancer_Research_UK.svg/320px-Cancer_Research_UK.svg.png" alt="CRUK"></p>
 
 ***
-### Tested Materials
+## Tested Materials
 
 * Ecoflex™ 00-10 
 * Ecoflex™ 00-30 
