@@ -6,7 +6,20 @@ This repository aims to offer the mechanical characteristics of a wide range of 
 applications and thus to aid material selection. Relying on the ASTM D412 testing standards we followed a rigorous protocol to characterize elastomers through tensile testing.
 
 ### Contributors
-
+ <table style="width:100%">
+  <tr>
+    <td>USMB</td>
+    <td><p><B>Luc Marechal</B></p><p>University Savoie Mont-Blanc, SYMME Lab</p></td>
+  </tr>
+  <tr>
+    <td>USMB</td>
+    <td><p><B>Pascale Balland</B></p><p>University Savoie Mont-Blanc, SYMME Lab</p></td>
+  </tr>
+  <tr>
+    <td>King's College London</td>
+    <td><p><B>Lukas Lindenroth</B></p><p>University Savoie Mont-Blanc, SYMME Lab</p></td>
+  </tr>
+</table> 
 
 
 ***
