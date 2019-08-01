@@ -5,5 +5,16 @@
 This repository aims to offer the mechanical characteristics of a wide range of elastomers for soft robotics
 applications and thus to aid material selection. Relying on the ASTM D412 testing standards we followed a rigorous protocol to characterize elastomers through tensile testing.
 
+### Tested Materials
 
-### Fabrication of the specimen
+* Ecoflex™ 00-10 
+* Ecoflex™ 00-30 
+* Ecoflex™ 00-50
+* Dragon Skin™ 10
+* Dragon Skin™ 20
+* Dragon Skin™ 30
+* Dragon Skin™ FX-Pro
+* Rebound™ 25
+* RTV615
+
+### Fabrication of the Specimen
