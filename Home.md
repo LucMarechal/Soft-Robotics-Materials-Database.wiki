@@ -24,4 +24,5 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
 * SOLOPLAST 150318
 
 ### Fabrication of the Specimen
+
 ![Elastomer_Fabrication_Step](https://user-images.githubusercontent.com/36209435/62267918-360fa100-b42e-11e9-9111-b786b8c4ebd2.png)
