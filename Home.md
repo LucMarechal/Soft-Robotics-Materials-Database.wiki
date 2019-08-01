@@ -16,7 +16,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
     <td><B>Prof. Pascale Balland</B><br>University Savoie Mont-Blanc, SYMME Lab</td>
   </tr>
   <tr>
-    <td>King's College London</td>
+    <td>![KCL](https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/King%27s_College_London_logo.svg/200px-King%27s_College_London_logo.svg.png)</td>
     <td><B>Lukas Lindenroth</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Laboratory</td>
   </tr>
 </table> 
