@@ -14,7 +14,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62291899-5dce2b80-b465-11e9-88a9-b274635e71ac.png"></td>
-    <td><B>Prof. Pascale Balland</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR</td>
+    <td><B>Prof. Pascale Balland, PhD, M.Eng</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR</td>
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62292113-e8168f80-b465-11e9-818c-1e9fa9ac0fe7.png"></td>
