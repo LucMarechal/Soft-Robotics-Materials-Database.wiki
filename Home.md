@@ -9,12 +9,12 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
  <table style="width:100%">
   <tr>
     <td width="20%"><img src="https://user-images.githubusercontent.com/36209435/62319107-8a9e3500-b49d-11e9-8571-57599f241067.png"></td>
-    <td width="80%"><B>Dr. Luc Marechal, PhD, Mres.Mechatronics, MSc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR
+    <td width="80%"><B>Dr. Luc Marechal, PhD EE, Mres.Mechatronics, MSc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR
 <br><br>Dr. Luc Marechal is Assistant Professor of Robotics and Mechatronics at USMB, Polytech Annecy Chambéry and Honorary Research Fellow at Imperial College London. He has an extensive experience in Mechatronics and Medical devices design. He is now involved in Research for realistic medical learning simulators with soft robotics actuators.</td>
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62319170-ac97b780-b49d-11e9-83d3-4d44727ca9aa.png"></td>
-    <td><B>Prof. Pascale Balland, PhD, MSc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR</td>
+    <td><B>Prof. Pascale Balland, PhD Sc.Techn, MSc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR</td>
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62319326-05ffe680-b49e-11e9-8a3c-b4a6dc7ddfdd.png"></td>
@@ -22,7 +22,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
   </tr>
   <tr>
     <td><img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/26/Imperial_College_London_logo.svg/320px-Imperial_College_London_logo.svg.png"></td>
-    <td><B>Fotis Petrou</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br><br>Fotis Petrou is an expert simulation and model developer in Surgery. He designs and produces highly realistic simulated models to cover the needs of The London General Surgical Skills Programme which offers practical lab-based training to senior surgical trainees. As a member of the Skills Team for the last 6 years he highly contributed to the production of more than 3000 surgical models & replaceable components.</td>
+    <td><B>Fotis Petrou, BSc</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br><br>Fotis Petrou is an expert simulation and model developer in Surgery. He designs and produces highly realistic simulated models to cover the needs of The London General Surgical Skills Programme which offers practical lab-based training to senior surgical trainees. As a member of the Skills Team for the last 6 years he highly contributed to the production of more than 3000 surgical models & replaceable components.</td>
   </tr>
   <tr>
     <td><img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/26/Imperial_College_London_logo.svg/320px-Imperial_College_London_logo.svg.png"></td>
@@ -30,7 +30,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62319513-6b53d780-b49e-11e9-99ac-63b94bea67ce.png"></td>
-    <td><B>Prof. Fernando Bello</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br><br>Professor Fernando Bello is a computer scientist and engineer working at the intersection of medicine, education and technology. He is a Professor of Surgical Computing and Simulation Science at Imperial College London. He is involved in several simulation-based training programmes in the UK and abroad and is Academic Co-director of Imperial's MSc in Surgical Innovation</td>
+    <td><B>Prof. Fernando Bello, PhD Biomed.Sys, BSc. EE</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br><br>Professor Fernando Bello is a computer scientist and engineer working at the intersection of medicine, education and technology. He is a Professor of Surgical Computing and Simulation Science at Imperial College London. He is involved in several simulation-based training programmes in the UK and abroad and is Academic Co-director of Imperial's MSc in Surgical Innovation</td>
   </tr>
 </table> 
 
