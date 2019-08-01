@@ -12,7 +12,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
     <td><B>Dr. Luc Marechal</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR</td>
   </tr>
   <tr>
-    <td><img src="https://upload.wikimedia.org/wikipedia/fr/thumb/a/ab/Universit%C3%A9_Savoie_Mont_Blanc_logo_2015.png/320px-Universit%C3%A9_Savoie_Mont_Blanc_logo_2015.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36209435/62291899-5dce2b80-b465-11e9-88a9-b274635e71ac.png"></td>
     <td><B>Prof. Pascale Balland</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR</td>
   </tr>
   <tr>
