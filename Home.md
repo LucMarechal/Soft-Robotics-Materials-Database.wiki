@@ -21,7 +21,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
   </tr>
   <tr>
     <td><img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/26/Imperial_College_London_logo.svg/320px-Imperial_College_London_logo.svg.png"></td>
-    <td><B>Fotis Petrou</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br>Fotis Petrou is an expert simulation and model developer in Surgery. He designs and produces highly realistic simulated models to cover the needs of The London General Surgical Skills Programme which offers practical lab-based training to senior surgical trainees. As a member of the Skills Team for the last 6 years he highly contributed to the production of more than 3000 surgical models & replaceable components.</td>
+    <td><B>Fotis Petrou</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br><br>Fotis Petrou is an expert simulation and model developer in Surgery. He designs and produces highly realistic simulated models to cover the needs of The London General Surgical Skills Programme which offers practical lab-based training to senior surgical trainees. As a member of the Skills Team for the last 6 years he highly contributed to the production of more than 3000 surgical models & replaceable components.</td>
   </tr>
   <tr>
     <td><img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/26/Imperial_College_London_logo.svg/320px-Imperial_College_London_logo.svg.png"></td>
@@ -29,7 +29,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62292334-7db21f00-b466-11e9-9771-178fe29be9d8.png"></td>
-    <td><B>Prof. Fernando Bello</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br>Professor Fernando Bello is a computer scientist and engineer working at the intersection of medicine, education and technology. He is a Professor of Surgical Computing and Simulation Science at Imperial College London. He is involved in several simulation-based training programmes in the UK and abroad and is Academic Co-director of Imperial's MSc in Surgical Innovation</td>
+    <td><B>Prof. Fernando Bello</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br><br>Professor Fernando Bello is a computer scientist and engineer working at the intersection of medicine, education and technology. He is a Professor of Surgical Computing and Simulation Science at Imperial College London. He is involved in several simulation-based training programmes in the UK and abroad and is Academic Co-director of Imperial's MSc in Surgical Innovation</td>
   </tr>
 </table> 
 
