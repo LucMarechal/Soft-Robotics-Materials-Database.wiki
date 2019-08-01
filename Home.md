@@ -16,5 +16,11 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
 * Dragon Skin™ FX-Pro
 * Rebound™ 25
 * RTV615
+* Mold Star™ 16 FAST
+* Mold Star™ 20T
+* SORTA-Clear™ 40
+* PlatSil®Gel-10
+* Psycho Paint®
+* SOLOPLAST 150318
 
 ### Fabrication of the Specimen
