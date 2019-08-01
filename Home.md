@@ -36,8 +36,10 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
 
 ### Support funding
 This work was initially supported by Cancer Research UK (CRUK) [Award Reference: C63674/A26161]
-![CRUK](https://upload.wikimedia.org/wikipedia/en/thumb/4/43/Cancer_Research_UK.svg/320px-Cancer_Research_UK.svg.png)
-
+<br><br>
+<CENTER>
+<p style="text-align:center;"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/4/43/Cancer_Research_UK.svg/320px-Cancer_Research_UK.svg.png" alt="CRUK"></p>
+</CENTER>
 
 ***
 ### Tested Materials
