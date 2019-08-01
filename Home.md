@@ -9,15 +9,15 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
  <table style="width:100%">
   <tr>
     <td>USMB</td>
-    <td><p><B>Luc Marechal</B></p><p>University Savoie Mont-Blanc, SYMME Lab</p></td>
+    <td><B>Dr.Luc Marechal</B><br>University Savoie Mont-Blanc, SYMME Lab</td>
   </tr>
   <tr>
     <td>USMB</td>
-    <td><p><B>Pascale Balland</B></p><p>University Savoie Mont-Blanc, SYMME Lab</p></td>
+    <td><B>Prof. Pascale Balland</B><br>University Savoie Mont-Blanc, SYMME Lab</td>
   </tr>
   <tr>
     <td>King's College London</td>
-    <td><p><B>Lukas Lindenroth</B></p><p>University Savoie Mont-Blanc, SYMME Lab</p></td>
+    <td><B>Lukas Lindenroth</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Laboratory</td>
   </tr>
 </table> 
 
