@@ -39,7 +39,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
 <table style="width:100%">
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62321194-61cc6e80-b4a2-11e9-99d6-8cd5f888c0a8.png"></td>
-    <td>Researchers are encouraged to contribute to the consolidation of this database of materials by applying the proposed set of methods. The database should benefit the soft robotics community and beyond. Contact Dr. Luc Marechal if you want to be a contributor !</td>
+    <td>Researchers are encouraged to contribute to the consolidation of this database of materials by applying the proposed set of methods. The database should benefit the soft robotics community and beyond. Contact Dr. Luc Marechal if you'd like to be a contributor !</td>
   </tr>
 </table> 
 
