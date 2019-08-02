@@ -23,7 +23,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
     <td><B>Lukas Lindenroth, PhD student, MSc.Robotics</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Lab., London, UK</td>
   </tr>
   <tr>
-    <td><img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/26/Imperial_College_London_logo.svg/320px-Imperial_College_London_logo.svg.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36209435/62348119-4beb9780-b4fc-11e9-9c2c-bf25fe33860e.png"></td>
     <td><B>Fotis Petrou, BSc. Agr.</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br><br>Fotis Petrou is an expert simulation and model developer in Surgery. He designs and produces highly realistic simulated models to cover the needs of The London General Surgical Skills Programme which offers practical lab-based training to senior surgical trainees. As a member of the Skills Team for the last 6 years he highly contributed to the production of more than 3000 surgical models & replaceable components.</td>
   </tr>
   <tr>
