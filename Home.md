@@ -70,3 +70,8 @@ This work was initially supported by Cancer Research UK (CRUK) [Award Reference:
 ### Fabrication of the Specimen
 
 ![Elastomer_Fabrication_Step](https://user-images.githubusercontent.com/36209435/62267918-360fa100-b42e-11e9-9111-b786b8c4ebd2.png)
+
+### Tensile Tests Raw Data
+
+Experimental tensile stress-strain data are available in the repository under the folder: 
+[https://github.com/LucMarechal/Soft-Robotics-Materials/tree/e825177c6777928b8be87c7a5b9428787bc849c0/Tensile%20Tests%20Data](raw data)
