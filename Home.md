@@ -20,7 +20,8 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62319326-05ffe680-b49e-11e9-8a3c-b4a6dc7ddfdd.png"></td>
-    <td><B>Lukas Lindenroth, PhD student, MSc.Robotics</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Lab., London, UK</td>
+    <td><B>Lukas Lindenroth, PhD student, MSc.Robotics</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Lab., London, UK<br><br>
+Lukas Lindenroth is a PhD student in Robotics at King's College London. His research interests involve the design and control of soft robots and image-guided medical robotics. Besides his academic work, Lukas conducted research in human exercise physiology for the European Space Agency and in control systems for medical devices at Siemens Healthineers.</td>
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62348119-4beb9780-b4fc-11e9-9c2c-bf25fe33860e.png"></td>
