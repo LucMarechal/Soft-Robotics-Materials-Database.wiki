@@ -16,7 +16,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62319170-ac97b780-b49d-11e9-83d3-4d44727ca9aa.png"></td>
-    <td><B>Prof. Pascale Balland, PhD Sc.Techn, MSc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR</td>
+    <td><B>Prof. Pascale Balland, PhD Sc.Techn, MSc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR<br><br>Dr. Pascale Balland is Professor of Mechanics of Materials for Mechatronics at USMB, IUT Annecy, France. She has a great experience in characterization and modelling of materials behaviours, especially for metals and composites. She is now involved in characterization of plastics used for soft robotics applications.</td>
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62319326-05ffe680-b49e-11e9-8a3c-b4a6dc7ddfdd.png"></td>
