@@ -84,7 +84,7 @@ This work was initially supported by Cancer Research UK (CRUK) [Award Reference:
 
 Experimental tensile stress-strain data are available in the repository under the folder: 
 
-https://github.com/LucMarechal/Soft-Robotics-Materials/tree/e825177c6777928b8be87c7a5b9428787bc849c0/Tensile%20Tests%20Data
+https://github.com/LucMarechal/Soft-Robotics-Materials/tree/master/Tensile%20Tests%20Data
 
 
 ### Constitutive Model Curve Fitting Script
