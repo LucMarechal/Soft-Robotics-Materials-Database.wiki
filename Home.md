@@ -91,4 +91,4 @@ https://github.com/LucMarechal/Soft-Robotics-Materials/tree/master/Tensile%20Tes
 
 Written in Python, it is availlable in the repository under the folder: 
 
-https://github.com/LucMarechal/Soft-Robotics-Materials/tree/e825177c6777928b8be87c7a5b9428787bc849c0/Python%20script%20fitting%20of%20hyperelastic%20constitutive%20models
+https://github.com/LucMarechal/Soft-Robotics-Materials/tree/master/Python%20script%20fitting%20of%20hyperelastic%20constitutive%20models
