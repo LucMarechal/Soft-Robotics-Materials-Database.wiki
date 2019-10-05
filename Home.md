@@ -13,8 +13,8 @@ A manuscript entitled **`Towards a Common Framework and Database of Materials fo
 ![SoRo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgRPbLpt28hgYxr01DCeI8zmdlC_KJGnSYQpNu3EmpIjHqbZg3)
 
 <center>
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgRPbLpt28hgYxr01DCeI8zmdlC_KJGnSYQpNu3EmpIjHqbZg3" alt="Simply Easy Learning" width="200" height="80">
-<center>
+<img src="https://cdn.imweb.me/thumbnail/20190123/5c4842531365f.jpg" alt="SoRo">
+</center>
 
 ### Contributors
 
