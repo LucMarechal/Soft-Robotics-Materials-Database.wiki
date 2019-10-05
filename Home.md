@@ -13,6 +13,9 @@ A manuscript entitled **`Towards a Common Framework and Database of Materials fo
 ![SoRo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgRPbLpt28hgYxr01DCeI8zmdlC_KJGnSYQpNu3EmpIjHqbZg3)
 
 ### Contributors
+
+This is a collaborative project that originally started with researchers from several universities such as University Savoie Mont-Blanc, Imperial College London and King's College London.
+
  <table style="width:100%">
   <tr>
     <td width="20%"><img src="https://user-images.githubusercontent.com/36209435/62319107-8a9e3500-b49d-11e9-8571-57599f241067.png"></td>
