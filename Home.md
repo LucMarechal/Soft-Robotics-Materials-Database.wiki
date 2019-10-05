@@ -10,7 +10,7 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
 ### Reference
 A manuscript entitled **`Towards a Common Framework and Database of Materials for Soft Robotics`** detailing the methodology has been submitted to [Soft Robotics (SoRo)](https://home.liebertpub.com/publications/soft-robotics/616/overview) journal and is curently under review.
 
-![SoRo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgRPbLpt28hgYxr01DCeI8zmdlC_KJGnSYQpNu3EmpIjHqbZg3)
+                         ![SoRo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgRPbLpt28hgYxr01DCeI8zmdlC_KJGnSYQpNu3EmpIjHqbZg3)
 
 ### Contributors
 
