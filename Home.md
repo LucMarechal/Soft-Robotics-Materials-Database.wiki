@@ -23,7 +23,7 @@ This is a collaborative project that originally started with researchers from se
 <br><br>Dr. Luc Marechal is Assistant Professor of Robotics and Mechatronics at USMB, Polytech Annecy Chambéry and Honorary Research Fellow at Imperial College London. He has an extensive experience in Mechatronics and Medical devices design. He is now involved in Research for realistic medical learning simulators with soft robotics actuators.</td>
   </tr>
   <tr>
-    <td><img src="https://user-images.githubusercontent.com/36209435/62319170-ac97b780-b49d-11e9-83d3-4d44727ca9aa.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36209435/66546599-a37e3300-eb3d-11e9-80a2-888879e6e4eb.png"></td>
     <td><B>Prof. Pascale Balland, PhD Sc.Techn, MSc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR<br><br>Dr. Pascale Balland is Professor of Mechanics of Materials for Mechatronics at USMB, IUT Annecy, France. She has a great experience in characterization and modelling of materials behaviours, especially for metals and composites. She is now involved in characterization of plastics used for soft robotics applications.</td>
   </tr>
   <tr>
