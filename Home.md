@@ -102,4 +102,4 @@ Written in Python, it is availlable in the repository under the folder:
 https://github.com/LucMarechal/Soft-Robotics-Materials/tree/master/Python%20script%20fitting%20of%20hyperelastic%20constitutive%20models
 
 
-https://user-images.githubusercontent.com/36209435/66546849-2606f280-eb3e-11e9-86f8-4f08e72e02af.gif
+<img src="https://user-images.githubusercontent.com/36209435/66546849-2606f280-eb3e-11e9-86f8-4f08e72e02af.gif" alt="animated_tensile_test" align="middle">
