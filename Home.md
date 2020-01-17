@@ -29,7 +29,7 @@ This is a collaborative project that originally started with researchers from se
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62319326-05ffe680-b49e-11e9-8a3c-b4a6dc7ddfdd.png"></td>
-    <td><B>Lukas Lindenroth, PhD Robotics, MSc.Robotics</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Lab., London, UK<br>UCL, EPSRC Centre for Interventional and Surgical Sciences (WEISS), London, UK<br><br>
+    <td><B>Dr. Lukas Lindenroth, PhD Robotics, MSc.Robotics</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Lab., London, UK<br>UCL, EPSRC Centre for Interventional and Surgical Sciences (WEISS), London, UK<br><br>
 Lukas Lindenroth is a PhD student in Robotics at King's College London. His research interests involve the design and control of soft robots and image-guided medical robotics. Besides his academic work, Lukas conducted research in human exercise physiology for the European Space Agency and in control systems for medical devices at Siemens Healthineers.</td>
   </tr>
   <tr>
