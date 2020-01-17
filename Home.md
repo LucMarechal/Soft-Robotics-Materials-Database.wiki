@@ -28,12 +28,12 @@ This is a collaborative project that originally started with researchers from se
     <td><B>Prof. Pascale Balland, PhD Sc.Techn, MSc.Eng.</B><br>University Savoie Mont-Blanc, SYMME Laboratory, Annecy, FR<br><br>Dr. Pascale Balland is Professor of Mechanics of Materials for Mechatronics at USMB, IUT Annecy, France. She has a great experience in characterization and modelling of materials behaviours, especially for metals and composites. She is now involved in characterization of plastics used for soft robotics applications.</td>
   </tr>
   <tr>
-    <td><img src="https://user-images.githubusercontent.com/36209435/62319326-05ffe680-b49e-11e9-8a3c-b4a6dc7ddfdd.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36209435/62319326-05ffe680-b49e-11e9-8a3c-b4a6dc7ddfdd.png"><img src="https://user-images.githubusercontent.com/36209435/72643681-8bedec00-396f-11ea-858f-c0d566112ede.png"></td>
     <td><B>Dr. Lukas Lindenroth, PhD Robotics, MSc.Robotics</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Lab., London, UK<br>UCL, EPSRC Centre for Interventional and Surgical Sciences (WEISS), London, UK<br><br>
 Lukas Lindenroth is a PhD student in Robotics at King's College London. His research interests involve the design and control of soft robots and image-guided medical robotics. Besides his academic work, Lukas conducted research in human exercise physiology for the European Space Agency and in control systems for medical devices at Siemens Healthineers.</td>
   </tr>
   <tr>
-    <td><img src="https://user-images.githubusercontent.com/36209435/62348119-4beb9780-b4fc-11e9-9c2c-bf25fe33860e.png"><img src="https://user-images.githubusercontent.com/36209435/72643681-8bedec00-396f-11ea-858f-c0d566112ede.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36209435/62348119-4beb9780-b4fc-11e9-9c2c-bf25fe33860e.png"></td>
     <td><B>Fotis Petrou, BSc. Agr.</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br><br>Fotis Petrou is an expert simulation and model developer in Surgery. He designs and produces highly realistic simulated models to cover the needs of The London General Surgical Skills Programme which offers practical lab-based training to senior surgical trainees. As a member of the Skills Team for the last 6 years he highly contributed to the production of more than 3000 surgical models & replaceable components.</td>
   </tr>
   <tr>
