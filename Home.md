@@ -33,7 +33,7 @@ This is a collaborative project that originally started with researchers from se
 Lukas Lindenroth is a PhD student in Robotics at King's College London. His research interests involve the design and control of soft robots and image-guided medical robotics. Besides his academic work, Lukas conducted research in human exercise physiology for the European Space Agency and in control systems for medical devices at Siemens Healthineers.</td>
   </tr>
   <tr>
-    <td><img src="https://user-images.githubusercontent.com/36209435/62348119-4beb9780-b4fc-11e9-9c2c-bf25fe33860e.png"></td>
+    <td><img src="https://user-images.githubusercontent.com/36209435/62348119-4beb9780-b4fc-11e9-9c2c-bf25fe33860e.png"><img src="https://user-images.githubusercontent.com/36209435/72643681-8bedec00-396f-11ea-858f-c0d566112ede.png"></td>
     <td><B>Fotis Petrou, BSc. Agr.</B><br>Imperial College London, Department of Surgery and Cancer, London, UK<br><br>Fotis Petrou is an expert simulation and model developer in Surgery. He designs and produces highly realistic simulated models to cover the needs of The London General Surgical Skills Programme which offers practical lab-based training to senior surgical trainees. As a member of the Skills Team for the last 6 years he highly contributed to the production of more than 3000 surgical models & replaceable components.</td>
   </tr>
   <tr>
