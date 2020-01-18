@@ -1,6 +1,8 @@
 # SOFT ROBOTICS MATERIALS DATABASE
 
-![USMB](https://assets.univ-smb.fr/signature/signatureLogoUSMB.gif)    ![SYMME](http://www.symme.univ-smb.fr/wp-content/uploads/2017/10/symme-logo-horiz.png)
+![SRMD](https://user-images.githubusercontent.com/36209435/72664640-91dfdd80-3a00-11ea-8731-5f6068490102.png)
+
+![USMB](https://assets.univ-smb.fr/signature/signatureLogoUSMB.gif)    ![SYMME](https://www.univ-smb.fr/symme/wp-content/uploads/sites/52/2019/11/cropped-logosymme-2.jpg)
 
 
 ### Purpose
