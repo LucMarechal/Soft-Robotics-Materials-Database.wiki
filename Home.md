@@ -15,7 +15,7 @@ A manuscript entitled **`Towards a Common Framework and Database of Materials fo
 
 ### Contributors
 
-This is a collaborative project that originally started with researchers from several universities such as University Savoie Mont-Blanc, Imperial College London and King's College London.
+This is a collaborative project that originally started with researchers from several universities such as University Savoie Mont-Blanc, Imperial College London, King's College London and UCL.
 
  <table style="width:100%">
   <tr>
