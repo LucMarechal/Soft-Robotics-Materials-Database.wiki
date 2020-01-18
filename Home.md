@@ -1,7 +1,5 @@
 ![SRMD](https://user-images.githubusercontent.com/36209435/72664756-f5b6d600-3a01-11ea-88b2-a3f3e46fe9f6.png)
 
-![USMB](https://assets.univ-smb.fr/signature/signatureLogoUSMB.gif)    ![SYMME](https://www.univ-smb.fr/symme/wp-content/uploads/sites/52/2019/11/cropped-logosymme-2.jpg)
-
 
 ### Purpose
 
