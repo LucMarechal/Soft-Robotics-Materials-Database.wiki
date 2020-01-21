@@ -59,8 +59,9 @@ This work was initially supported by Cancer Research UK (CRUK) [Award Reference:
 
 * Ecoflex™ 00-10 
 * Ecoflex™ 00-30 
+* Ecoflex™ 00-35 FAST 
 * Ecoflex™ 00-50
-* Dragon Skin™ 10
+* Dragon Skin™ 10 MEDIUM
 * Dragon Skin™ 20
 * Dragon Skin™ 30
 * Dragon Skin™ FX-Pro
@@ -68,6 +69,7 @@ This work was initially supported by Cancer Research UK (CRUK) [Award Reference:
 * RTV615
 * Mold Star™ 16 FAST
 * Mold Star™ 20T
+* Body Double™ SILK
 * SORTA-Clear™ 40
 * PlatSil®Gel-10
 * Psycho Paint®
