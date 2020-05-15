@@ -1,14 +1,11 @@
 ### Fabrication of the Specimen
-
+![Elastomer_Fabrication_Step](https://user-images.githubusercontent.com/36209435/62267918-360fa100-b42e-11e9-9111-b786b8c4ebd2.png)
 1. Mixing of the two parts
 2. de-airing the mixture, 
 3. pouring into molds
 4. curing for 24h, 
 5. measuring the dimensions,
 6. inspecting the quality.
-
-![Elastomer_Fabrication_Step](https://user-images.githubusercontent.com/36209435/62267918-360fa100-b42e-11e9-9111-b786b8c4ebd2.png)
-
 
 ### Tensile Tests Raw Data
 
