@@ -74,30 +74,3 @@ This work was initially supported by Cancer Research UK (CRUK) [Award Reference:
 * PlatSil®Gel-10
 * Psycho Paint®
 * SOLOPLAST 150318
-
-### Fabrication of the Specimen
-
-1. Mixing of the two parts
-2. de-airing the mixture, 
-3. pouring into molds
-4. curing for 24h, 
-5. measuring the dimensions,
-6. inspecting the quality.
-
-![Elastomer_Fabrication_Step](https://user-images.githubusercontent.com/36209435/62267918-360fa100-b42e-11e9-9111-b786b8c4ebd2.png)
-
-
-### Tensile Tests Raw Data
-
-<img src="https://user-images.githubusercontent.com/36209435/66546849-2606f280-eb3e-11e9-86f8-4f08e72e02af.gif" alt="animated_tensile_test" align="middle" width="260" height="470">
-
-Experimental tensile stress-strain data are available in the repository under the folder: 
-
-https://github.com/LucMarechal/Soft-Robotics-Materials/tree/master/Tensile%20Tests%20Data
-
-
-### Constitutive Model Curve Fitting Script
-
-Written in Python, it is availlable in the repository under the folder: 
-
-https://github.com/LucMarechal/Soft-Robotics-Materials/tree/master/Python%20script%20fitting%20of%20hyperelastic%20constitutive%20models
