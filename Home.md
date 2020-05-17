@@ -10,8 +10,10 @@ applications and thus to aid material selection. Relying on the ASTM D412 testin
 
 ### The Soft Robotics Database App
 
-https://soro-materials-database.herokuapp.com/
 No installation needed. Just use the online App !
+
+https://soro-materials-database.herokuapp.com/
+
 
 
 ### Reference
