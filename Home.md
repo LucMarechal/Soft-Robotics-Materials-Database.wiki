@@ -8,6 +8,12 @@
 This **open source database** aims to offer the mechanical characteristics of a wide range of elastomers for soft robotics
 applications and thus to aid material selection. Relying on the ASTM D412 testing standards we followed a rigorous protocol to characterize elastomers through tensile testing.
 
+### The Soft Robotics Database App
+
+https://soro-materials-database.herokuapp.com/
+No installation needed. Just use the online App !
+
+
 ### Reference
 A manuscript entitled **`Towards a Common Framework and Database of Materials for Soft Robotics`** has been submitted and accepted from [Soft Robotics (SoRo)](https://home.liebertpub.com/publications/soft-robotics/616/overview) journal. In this paper you will find the methodology explained in details.
 
