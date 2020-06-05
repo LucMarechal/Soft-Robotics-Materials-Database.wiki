@@ -19,6 +19,7 @@ No installation needed. Just use it online !  https://soro-materials-database.he
 
 
 {{Clickable button|Button text|color=white}}
+<button type="button">Click Me!</button>
 
 
 ### Reference
