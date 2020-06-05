@@ -18,7 +18,7 @@ No installation needed. Just use it online !  https://soro-materials-database.he
 </p>
 
 
-
+{{Clickable button|Button text|color=white}}
 
 
 ### Reference
