@@ -17,7 +17,6 @@ No installation needed. Just use it online !  https://soro-materials-database.he
   <img src="https://github.com/LucMarechal/Soft-Robotics-Materials-Database/blob/master/assets/dash_app.png" alt="Soro Material Database app" align="middle" width="100%">
 </p>
 
-[![Flattr this git repo](http://api.flattr.com/button/flattr-badge-large.png)](https://soro-materials-database.herokuapp.com/)
 
 
 ### Reference
