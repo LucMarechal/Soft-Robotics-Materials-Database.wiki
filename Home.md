@@ -18,6 +18,7 @@ No installation needed. Just use it online !  https://soro-materials-database.he
 </p>
 
 [Click me](http://www.google.com){: .btn}
+[button url="http://www.google.com"]
 
 
 ### Reference
