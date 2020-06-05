@@ -1,7 +1,7 @@
 ![SRMD](https://user-images.githubusercontent.com/36209435/72664756-f5b6d600-3a01-11ea-88b2-a3f3e46fe9f6.png)
 
 <button type="button" class="btn btn-{{include.button_class}} active">{{include.button_name}}</button>
-{% include button.html button_name="My Button" button_class="primary" %}
+{include button.html button_name="My Button" button_class="primary"}
 
 
 ### Purpose
