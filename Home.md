@@ -1,15 +1,15 @@
 ![SRMD](https://user-images.githubusercontent.com/36209435/72664756-f5b6d600-3a01-11ea-88b2-a3f3e46fe9f6.png)
 
 
-### Purpose
+Standardised characterisation of hyperelastic silicone rubbers is difficult and requires specific equipment, which poses a hindrance to the rapidly-growing soft robotics community. This **open source database** aims to address said problems by providing information on a wide range of elastomers relevant to soft robotics applications. 
+The database currently holds data for 17 silicone rubbers across a wide range of manufacturers and material hardnesses. The materials have been characterised on an Instron 5569 tensile test machine according to the ASTM D412 testing standard. Raw data is made available both on Github and within the provided [Soft Robotics Database App](https://soro-materials-database.herokuapp.com/).
 
-This **open source database** aims to offer the mechanical characteristics and constitutive models of a wide range of elastomers for soft robotics applications and thus to aid material selection.
 
 ### The Soft Robotics Database App
 
-Fitting the experimental data with a wide range of models is possible via the `The Soft Robotics Database App`
+In addition to visualising raw experimental data, the app allows you to fit a range of constitutive models and extract the respective model parameters for your own soft robotics applications in the **Constitutive Models** section. Detailed information on the test setup used to acquire the experimental data is provided within the app and on the respective [Wiki page](https://github.com/LucMarechal/Soft-Robotics-Materials-Database/wiki/Setup-and-Characterisation). The **Materials Comparison** tab lets you to easily visualise and compare all tested materials to select the right silicone rubber for your soft robot projects.
 
-No installation needed. Just use it online !  https://soro-materials-database.herokuapp.com/
+
 
 <p align="center">
   <img src="https://github.com/LucMarechal/Soft-Robotics-Materials-Database/blob/master/assets/dash_app.png" alt="Soro Material Database app" align="middle" width="100%">
@@ -23,6 +23,9 @@ A manuscript entitled **`Towards a Common Framework and Database of Materials fo
 <p align="center">
   <img src="https://cdn.imweb.me/thumbnail/20190123/5c4842531365f.jpg" alt="SoRo" align="middle">
 </p>
+
+If you use any of the provided data in your own research, we would appreciate if you could cite us using the following reference.
+
 
 ### Contributors
 
@@ -41,7 +44,7 @@ This is a collaborative project that originally started with researchers from se
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62319326-05ffe680-b49e-11e9-8a3c-b4a6dc7ddfdd.png"><img src="https://user-images.githubusercontent.com/36209435/72643681-8bedec00-396f-11ea-858f-c0d566112ede.png"></td>
     <td><B>Dr. Lukas Lindenroth, PhD Robotics, MSc.Robotics</B><br>King's College London, Department of Informatics, Haptics Mechatronics and Medical Robotics (HaMMeR) Lab., London, UK<br>UCL, EPSRC Centre for Interventional and Surgical Sciences (WEISS), London, UK<br><br>
-Lukas Lindenroth is a PhD student in Robotics at King's College London. His research interests involve the design and control of soft robots and image-guided medical robotics. Besides his academic work, Lukas conducted research in human exercise physiology for the European Space Agency and in control systems for medical devices at Siemens Healthineers.</td>
+Lukas Lindenroth is Postdoctoral Research Fellow in the Surgical Robot Vision group at UCL Weiss. His research interests involve the design and control of soft robots and image-guided medical robotics. Besides his academic work, Lukas conducted research in human exercise physiology for the European Space Agency and in control systems for medical devices at Siemens Healthineers.</td>
   </tr>
   <tr>
     <td><img src="https://user-images.githubusercontent.com/36209435/62348119-4beb9780-b4fc-11e9-9c2c-bf25fe33860e.png"></td>
