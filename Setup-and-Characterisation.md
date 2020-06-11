@@ -1,4 +1,4 @@
-Relying on the ASTM D412 testing standards, the materials are characterised tensile testing of dumbell shaped specimens.
+Relying on the ASTM D412 testing standards, the materials are characterised tensile testing of dumbell shaped specimens. CAD file for the respective moulds are provided [here](https://github.com/LucMarechal/Soft-Robotics-Materials-Database/tree/master/Specimen%20Moulds%20CAD%20files).
 
 ### Fabrication of the Specimen
 ![Elastomer_Fabrication_Step](https://user-images.githubusercontent.com/36209435/62267918-360fa100-b42e-11e9-9111-b786b8c4ebd2.png)
@@ -15,8 +15,7 @@ Relying on the ASTM D412 testing standards, the materials are characterised tens
 
 Experimental tensile stress-strain data are available in the repository under the folder: 
 
-https://github.com/LucMarechal/Soft-Robotics-Materials/tree/master/Tensile%20Tests%20Data
-
+https://github.com/LucMarechal/Soft-Robotics-Materials-Database/tree/master/Tensile-Tests-Data
 
 ### Constitutive Model Curve Fitting Script
 An open source online app is available to fit experimental tensile stress-strain data : 
