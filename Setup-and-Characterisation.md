@@ -1,13 +1,13 @@
-Relying on the ASTM D412 testing standards, the materials are characterised tensile testing of dumbell-shaped specimens. CAD files for the respective moulds are provided [here](https://github.com/LucMarechal/Soft-Robotics-Materials-Database/tree/master/Specimen%20Moulds%20CAD%20files).
+Materials are characterised according to the ASTM D412 testing standard which dictates dumbbell-shaped specimen. CAD files of the moulds used to create said specimen are provided [here](https://github.com/LucMarechal/Soft-Robotics-Materials-Database/tree/master/Specimen%20Moulds%20CAD%20files).
 
 ### Fabrication of the Specimen
 ![Elastomer_Fabrication_Step](https://user-images.githubusercontent.com/36209435/62267918-360fa100-b42e-11e9-9111-b786b8c4ebd2.png)
 
-Specimen are created given the following protocol.
+Specimen are fabricated according to the following protocol.
 
-1. Mixing of the two components
-2. De-airing mixture
-3. Pouring the mixture into 3d printed moUlds
+1. Mixing of the two components given the correct ratio specified by the manufacturer
+2. De-airing mixture using a vacuum chamber
+3. Pouring or injecting the mixture into 3d printed moulds
 4. Curing for at least 24h
 5. Verifying the correct dimensions
 6. Inspecting the specimen for imperfections such as trapped air bubbles
