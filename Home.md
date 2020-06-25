@@ -18,7 +18,7 @@ In addition to visualising raw experimental data, the app allows you to fit a ra
 
 
 ### Reference
-A manuscript entitled **`Towards a Common Framework and Database of Materials for Soft Robotics`** has been submitted and accepted from [Soft Robotics (SoRo)](https://home.liebertpub.com/publications/soft-robotics/616/overview) journal. In this paper you will find the methodology explained in details.
+A manuscript entitled **`Luc Marechal, Pascale Balland, Lukas Lindenroth, Fotis Petrou, Christos Kontovounisios and Fernando Bello, Towards a Common Framework and Database of Materials for Soft Robotics. Soft Robotics. 2020. (In Press)`** has been submitted and accepted from [Soft Robotics (SoRo)](https://home.liebertpub.com/publications/soft-robotics/616/overview) journal. In this paper you will find the methodology explained in details.
 
 <p align="center">
   <img src="https://cdn.imweb.me/thumbnail/20190123/5c4842531365f.jpg" alt="SoRo" align="middle">
