@@ -10,10 +10,10 @@ Hyperelastic material models often rely upon the strain energy density function 
 
 ### Relevant references
 
-Martins PALS, Natal Jorge RM, Ferreira AJM.  A Comparative Study of Several Material Models for Prediction of Hyperelastic Properties: Applicationto Silicone-Rubber and Soft Tissues.  Strain. 2006;42(3):135–147.
+Martins PALS, Natal Jorge RM, Ferreira AJM. A Comparative Study of Several Material Models for Prediction of Hyperelastic Properties: Application to Silicone-Rubber and Soft Tissues. Strain. 2006;42(3):135–147.
 
-Rackl  M.  Material  testing  and  hyperelastic  material  model  curve  fitting  for  Ogden,  Polynomial  and  Yeoh  models.  In:  ScilabTEC  (7  th  InternationalScilab Users Conference). Paris; 2015.
+Rackl  M. Material testing and hyperelastic material model curve fitting for Ogden, Polynomial and Yeoh models. In: ScilabTEC (7th International Scilab Users Confer ence). Paris; 2015.
 
-Ogden RW, Saccomandi G, Sgura I.  Fitting hyperelastic models to experimental data.  Computational Mechanics. 2004 nov;34(6):484–502.
+Ogden RW, Saccomandi G, Sgura I. Fitting hyperelastic models to experimental data. Computational Mechanics. 2004 nov;34(6):484–502.
 
-Bergström J.  Elasticity/Hyperelasticity.  In: Mechanics of Solid Polymers: Theory and Computational Modeling. William Andrew Publishing; 2015. p.209–307.
+Bergström J. Elasticity/Hyperelasticity. In: Mechanics of Solid Polymers: Theory and Computational Modeling. William Andrew Publishing; 2015. p.209–307.
