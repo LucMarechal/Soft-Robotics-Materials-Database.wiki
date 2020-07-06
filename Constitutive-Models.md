@@ -12,7 +12,34 @@ Hyperelastic material models often rely upon the strain energy density function 
 
 <img src="https://render.githubusercontent.com/render/math?math=W = \sum\limits_{p=1}^{n}{\frac{\mu_{p}}{\alpha_{p}}}">
 
+`
+def OgdenModel(self, parameters, Strain):
+    """Ogden hyperelastic model (incompressible material under uniaxial tension)
+    Uses true strain and true stress data"""
 
+    # parameter is a 1D array : [mu0,mu1,...,mun,alpha0,alpha1,...,alphan] 
+    muVec = parameters.reshape(2, self.order)[0]    # muVec is a 1D array : [mu0,mu1,...,mun]
+    alphaVec = parameters.reshape(2, self.order)[1] # muVec is a 1D array : [alpha0,alpha1,...,alphan]
+
+    if self.data_type == 'True':
+        lambd = np.exp(Strain)   # lambd i.e lambda
+    elif self.data_type == 'Engineering':
+        lambd = 1 + Strain
+    else:
+        print("Data type error. Data is neither 'True' or 'Engineering'. ") 
+
+    # broadcasting method to speed up computation
+    lambd = lambd[np.newaxis, :]
+    muVec = muVec[:self.order, np.newaxis]
+    alphaVec = alphaVec[:self.order, np.newaxis]
+
+    if self.data_type == 'True':
+        Stress = np.sum(2*muVec*(lambd**(alphaVec - 1) - lambd**(-((1/2)*alphaVec + 1))), axis=0)
+    elif self.data_type == 'Engineering':
+        Stress = np.sum((2*muVec*(lambd**(alphaVec - 1) - lambd**(-((1/2)*alphaVec + 1)))/lambd), axis=0)
+
+    return Stress
+`
 
 ### Relevant references
 
