@@ -12,6 +12,8 @@ Hyperelastic material models often rely upon the strain energy density function 
 
 <img src="https://render.githubusercontent.com/render/math?math=W = \sum\limits_{p=1}^{n}{\frac{\mu_{p}}{\alpha_{p}}}">
 
+
+### Python implementation
 `
 def OgdenModel(self, parameters, Strain):
     """Ogden hyperelastic model (incompressible material under uniaxial tension)
