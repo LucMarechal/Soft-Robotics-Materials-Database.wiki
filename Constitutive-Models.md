@@ -6,8 +6,7 @@ Hyperelastic material models often rely upon the strain energy density function 
 <br/><br/>  
 <img src="https://render.githubusercontent.com/render/math?math=\sigma_{\text{eng uniax}} = 2 \left(\lambda - \dfrac{1}{\lambda^{-2}}\right) \cdot \left(\dfrac{\partial W}{\partial I_{1}} + \dfrac{1}{\lambda}\dfrac{\partial W}{\partial I_{2}}\right)">
 <br/><br/>
-where, the Cauchy-Green invariants I<sub>1</sub> and I<sub>2</sub>, are in this particular case a function of the stretch _**lambda**_:
-<br/><br/>
+where, the Cauchy-Green invariants I<sub>1</sub> and I<sub>2</sub>, are in this particular case a function of the stretch lambda:
 
 ![equation](https://latex.codecogs.com/svg.latex?I_%7B1%7D%20%3D%20%5Clambda%5E%7B2%7D%20+%20%5Cdfrac%7B2%7D%7B%5Clambda%7D%20%24%2C%20%24I_%7B2%7D%20%3D%202%20%5Clambda%5E%7B2%7D%20+%20%5Cdfrac%7B1%7D%7B%5Clambda%5E%7B2%7D%7D%20%24%2C%20with%20%24%5Clambda%20%3D%20%5Cexp%28%5Cvarepsilon_%7B%5Ctext%7Btrue%20uniax%7D%7D%29)
 
