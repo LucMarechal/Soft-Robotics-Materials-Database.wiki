@@ -78,6 +78,7 @@ def OgdenModel(self, parameters, Strain):
 ```python
 import numpy as np
 import matplotlib as plt
+from Hyperelastic import Hyperelastic
 
 # Hyperelastic object
 hyperelastic = Hyperelastic('Ogden', np.array([0]), 3, 'True')  # Instantiate an Hyperalastic object : Ogden model of order 3 using True data type
@@ -137,6 +138,7 @@ def YeohModel(self, cVec, Strain):
 ```python
 import numpy as np
 import matplotlib as plt
+from Hyperelastic import Hyperelastic
 
 # Hyperelastic object
 hyperelastic = Hyperelastic('Yeoh', np.array([0]), 2, 'Engineering')  # Instantiate an Hyperalastic object : Ogden model of order 2 using Engineering data type
