@@ -141,7 +141,7 @@ import matplotlib as plt
 from Hyperelastic import Hyperelastic
 
 # Hyperelastic object
-hyperelastic = Hyperelastic('Yeoh', np.array([0]), 2, 'Engineering')  # Instantiate an Hyperalastic object : Ogden model of order 2 using Engineering data type
+hyperelastic = Hyperelastic('Yeoh', np.array([0]), 2, 'Engineering')  # Instantiate an Hyperalastic object : Yeoh model of order 2 using Engineering data type
 
 model_param = np.array([3.278, 0.384])   # [C1, C2]
 engStrain = linspace(0, 1.5, 50)
