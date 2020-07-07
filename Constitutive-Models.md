@@ -27,6 +27,26 @@ where, the Cauchy-Green invariants I<sub>1</sub> and I<sub>2</sub>, are in this 
 
 ```python
 
+import numpy as np
+
+class Hyperelastic:
+
+    def __init__(self, model, parameters, order, data_type):
+        self.model = model
+        self.order = order
+        self.parameters = parameters
+        self.param_names = []
+        self.data_type = data_type
+
+        if model == 'Ogden':
+            initialGuessMu = np.array([0.1]*self.order)
+            initialGuessAlpha = np.array([0.2]*self.order)
+            self.initialGuessParam = np.append(initialGuessMu,initialGuessAlpha)
+            self.nbparam = self.order*2
+            muVec_names = ["µ1","µ2","µ3"][0:self.order]
+            alphaVec_names = ["α1","α2","α3"][0:self.order]
+            self.param_names = np.append(muVec_names,alphaVec_names)
+
 def OgdenModel(self, parameters, Strain):
     """Ogden hyperelastic model (incompressible material under uniaxial tension)
     Uses true strain and true stress data"""
@@ -53,6 +73,25 @@ def OgdenModel(self, parameters, Strain):
         Stress = np.sum((2*muVec*(lambd**(alphaVec - 1) - lambd**(-((1/2)*alphaVec + 1)))/lambd), axis=0)
 
     return Stress
+```
+
+### Example
+```python
+import numpy as np
+import matplotlib as plt
+
+# Hyperelastic object
+hyperelastic = Hyperelastic('Ogden', np.array([0]), 3, 'True')
+
+model_param = np.array([ 0.35401376, -0.1295043,  -0.2269272,   3.31652768,  3.27872196, 3.27875269])   # [mu1,mu2,mu3,alpha1,alpha2,alpha3]
+trueStrain = linspace(0, 1.5, 50)
+trueStress_Ogden = hyperelastic.ConsitutiveModel(model_param, trueStrain)
+
+plt.plot(trueStrain, trueStress, 'r')
+plt.xlabel('True Strain')
+plt.ylabel('True Stress (MPa)')
+plt.grid('on')
+plt.show() 
 ```
 
 ## Relevant references
