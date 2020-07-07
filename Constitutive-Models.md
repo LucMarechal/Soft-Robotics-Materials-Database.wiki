@@ -85,7 +85,7 @@ hyperelastic = Hyperelastic('Ogden', np.array([0]), 3, 'True')
 
 model_param = np.array([ 0.35401376, -0.1295043,  -0.2269272,   3.31652768,  3.27872196, 3.27875269])   # [mu1,mu2,mu3,alpha1,alpha2,alpha3]
 trueStrain = linspace(0, 1.5, 50)
-trueStress_Ogden = hyperelastic.ConsitutiveModel(model_param, trueStrain)
+trueStress = hyperelastic.ConsitutiveModel(model_param, trueStrain)
 
 plt.plot(trueStrain, trueStress, 'r')
 plt.xlabel('True Strain')
