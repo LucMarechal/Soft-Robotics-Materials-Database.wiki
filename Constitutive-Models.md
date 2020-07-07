@@ -81,7 +81,7 @@ import numpy as np
 import matplotlib as plt
 
 # Hyperelastic object
-hyperelastic = Hyperelastic('Ogden', np.array([0]), 3, 'True')  # Instantiate an Hyperalastic object : Ogend model of order 3 using True data type
+hyperelastic = Hyperelastic('Ogden', np.array([0]), 3, 'True')  # Instantiate an Hyperalastic object : Ogden model of order 3 using True data type
 
 model_param = np.array([0.354, -0.129, -0.226, 3.316,  3.278, 3.278])   # [mu1, mu2, mu3, alpha1, alpha2, alpha3]
 trueStrain = linspace(0, 1.5, 50)
