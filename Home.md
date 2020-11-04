@@ -9,12 +9,7 @@ The database currently holds data for 17 silicone rubbers across a wide range of
 In addition to visualising raw experimental data, the app allows you to fit a range of constitutive models and extract the respective model parameters for your own soft robotics applications in the **Constitutive Models** section. Detailed information on the test setup used to acquire the experimental data is provided within the app and on the respective [Wiki page](https://github.com/LucMarechal/Soft-Robotics-Materials-Database/wiki/Setup-and-Characterisation). The **Materials Comparison** tab lets you to easily visualise and compare all tested materials to select the right silicone rubber for your soft robot projects.
 
 
-
-<p align="center">
-  <img src="https://github.com/LucMarechal/Soft-Robotics-Materials-Database/blob/master/assets/dash_app.png" alt="Soro Material Database app" align="middle" width="100%">
-</p>
-
-[![Watch the video](https://github.com/LucMarechal/Soft-Robotics-Materials-Database/blob/master/assets/dash_app.png)](https://youtu.be/vt5fpE0bzSY)
+[![Watch the video](https://github.com/LucMarechal/Soft-Robotics-Materials-Database/blob/master/assets/dash_app.png)](https://github.com/LucMarechal/Soft-Robotics-Materials-Database/blob/master/assets/Soft_Robotics_Materials_Database.mp4)
 
 
 
