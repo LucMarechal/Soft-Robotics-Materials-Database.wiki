@@ -14,6 +14,8 @@ In addition to visualising raw experimental data, the app allows you to fit a ra
   <img src="https://github.com/LucMarechal/Soft-Robotics-Materials-Database/blob/master/assets/dash_app.png" alt="Soro Material Database app" align="middle" width="100%">
 </p>
 
+[![Watch the video](https://github.com/LucMarechal/Soft-Robotics-Materials-Database/blob/master/assets/dash_app.png)](https://youtu.be/vt5fpE0bzSY)
+
 
 
 ### Reference
