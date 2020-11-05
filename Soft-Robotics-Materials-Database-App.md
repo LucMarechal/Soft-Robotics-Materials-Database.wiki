@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://soro-materials-database.herokuapp.com/"><img width=80" height="80" src="assets/SoRoDB_App_icon.svg"></a>
+  <a href="https://soro-materials-database.herokuapp.com/"><img width=80" height="80" src="https://raw.githubusercontent.com/LucMarechal/Soft-Robotics-Materials-Database/master/assets/SoRoDB_App_icon.svg"></a>
 </p>
 
 # Fit experimental data and derive constitutive model parameters
