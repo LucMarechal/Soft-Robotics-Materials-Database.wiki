@@ -4,7 +4,7 @@
 
 2) Select Data type between True or Engineering
 
-3) Select Medel selection
+3) Select Model selection
 - Manual : You have to choose the Constitutive Model and the Order
 - Auto : All constitutive models are tested and the best fitting model is returned with its parameters
 
