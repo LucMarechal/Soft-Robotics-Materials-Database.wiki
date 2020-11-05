@@ -9,6 +9,6 @@
 - Auto : All constitutive models are tested and the best fitting model is returned with its parameters
 
 4) Adjust the strain range with the graph handles
-![handles](https://user-images.githubusercontent.com/36209435/98234744-251edb00-1f61-11eb-956d-8c2627cc31fe.png/s=200)
+<img src="https://user-images.githubusercontent.com/36209435/98234744-251edb00-1f61-11eb-956d-8c2627cc31fe.png" width="100">
 
 5) Click on FIT DATA button
