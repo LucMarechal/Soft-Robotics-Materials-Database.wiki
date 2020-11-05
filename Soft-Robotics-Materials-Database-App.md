@@ -1,4 +1,6 @@
-<a href="https://soro-materials-database.herokuapp.com/"><img width=80" height="80" src="assets/SoRoDB_App_icon.svg"></a>
+<p align="center">
+  <a href="https://soro-materials-database.herokuapp.com/"><img width=80" height="80" src="assets/SoRoDB_App_icon.svg"></a>
+</p>
 
 # Fit experimental data and derive constitutive model parameters
 
