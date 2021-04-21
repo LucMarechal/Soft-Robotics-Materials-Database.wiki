@@ -18,4 +18,4 @@ The fitted model parameters are indicated according to the defined formulation w
 
 ![PlotArea](https://user-images.githubusercontent.com/12684124/98274802-cae73f80-1f8b-11eb-85c8-773c64ad2b67.png)
 
-<video src="https://user-images.githubusercontent.com/36209435/115527428-55e59900-a291-11eb-8298-0886f42c2df9.mp4"></video>
+[![Watch the video]](https://user-images.githubusercontent.com/36209435/115527428-55e59900-a291-11eb-8298-0886f42c2df9.mp4)
