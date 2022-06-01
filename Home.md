@@ -14,7 +14,7 @@ In addition to visualising raw experimental data, the app allows you to fit a ra
 
 
 ### Reference
-A manuscript entitled [**`Luc Marechal, Pascale Balland, Lukas Lindenroth, Fotis Petrou, Christos Kontovounisios and Fernando Bello, Towards a Common Framework and Database of Materials for Soft Robotics, Soft Robotics, Vol.8, No.3, 2021`**] (https://www.liebertpub.com/doi/pdf/10.1089/soro.2019.0115) has been published in [Soft Robotics (SoRo)](https://www.liebertpub.com/doi/pdf/10.1089/soro.2019.0115) journal. In this paper you will find the methodology explained in details.
+A manuscript entitled **`Luc Marechal, Pascale Balland, Lukas Lindenroth, Fotis Petrou, Christos Kontovounisios and Fernando Bello, Towards a Common Framework and Database of Materials for Soft Robotics, Soft Robotics, Vol.8, No.3, 2021`** has been published in [Soft Robotics (SoRo)](https://www.liebertpub.com/doi/pdf/10.1089/soro.2019.0115) journal. In this paper you will find the methodology explained in details.
 
 https://www.liebertpub.com/doi/pdf/10.1089/soro.2019.0115
 
