@@ -1,7 +1,7 @@
 <img src="https://github.com/LucMarechal/Soft-Robotics-Materials-Database/blob/master/assets/Soft_Robotics_Materials_Database_Logo_univ.svg" alt="SoRo database logo" width="900"/>
 
 Standardised characterisation of hyperelastic silicone rubbers is difficult and requires specific equipment, which poses a hindrance to the rapidly-growing soft robotics community. This **open source database** aims to address said problems by providing information on a wide range of elastomers relevant to soft robotics applications. 
-The database currently holds data for 17 silicone rubbers across a wide range of manufacturers and material hardnesses. The materials have been characterised on an Instron 5569 tensile test machine according to the ASTM D412 testing standard. Raw data is made available both on Github and within the provided [Soft Robotics Database App](https://soro-materials-database.herokuapp.com/).
+The database currently holds data for 17 silicone rubbers across a wide range of manufacturers and material hardnesses. The materials have been characterised on an Instron 5569 tensile test machine according to the ASTM D412 testing standard. Raw data is made available both on Github and within the provided [Soft Robotics Database App](https://soro-materials-database.onrender.com/).
 
 
 ### The Soft Robotics Database App
