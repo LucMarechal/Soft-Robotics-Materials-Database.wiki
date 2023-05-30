@@ -2,21 +2,6 @@
 
 Hyperelastic material models often rely upon the strain energy density function _**W**_ formulated in terms of strain invariants. Under the assumption of an isotropic incompressible behavior of the material under uniaxial loading, the principal Cauchy stress constitutive models as a function of invariants yields:
 
-$\left(\lambda_{1}=\lambda , \lambda_{2} = \lambda_{3} = \lambda^{-1/2}\right)$
-
-$W = C_{10}\left(I_{1}+3\right) + C_{01}\left(I_{2}-3\right)$
-
-$W = W(I_{1},I_{2},I_{3})$
-
-$I_{1}={\lambda_{1}}^{2} + {\lambda_{2}}^{2} + {\lambda_{3}}^{2}$
-
-$I_{2}={\lambda_{1}}^{2}{\lambda_{2}}^{2} + {\lambda_{2}}^{2}{\lambda_{3}}^{2} + {\lambda_{1}}^{2}{\lambda_{3}}^{2}$
-
-$I_{3}={\lambda_{1}}^{2}{\lambda_{2}}^{2}{\lambda_{3}}^{2}$
-
-
-$\sigma_{\text{true uniax}} = 2 \left(\lambda^{2} -\dfrac{1}{\lambda}\right) \cdot \left(C_{10} + \dfrac{C_{01}}{\lambda}\right)$
-
 $\sigma_{\text{true uniax}} = 2 \left(\lambda^{2} -\dfrac{1}{\lambda}\right) \cdot \left(\dfrac{\partial W}{\partial I_{1}} + \dfrac{1}{\lambda}\dfrac{\partial W}{\partial I_{2}}\right)$
 
 $\sigma_{\text{eng uniax}} = 2 \left(\lambda -\dfrac{1}{\lambda^{2}}\right) \cdot \left(\dfrac{\partial W}{\partial I_{1}} + \dfrac{1}{\lambda}\dfrac{\partial W}{\partial I_{2}}\right)$
