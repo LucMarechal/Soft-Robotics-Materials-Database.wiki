@@ -4,7 +4,13 @@ Hyperelastic material models often rely upon the strain energy density function 
 
 
 $W = W(I_{1},I_{2},I_{3})$
+
 $I_{1}={\lambda_{1}}^{2} + {\lambda_{2}}^{2} + {\lambda_{3}}^{2}$
+
+$I_{2}={\lambda_{1}}^{2}{\lambda_{2}}^{2} + {\lambda_{2}}^{2}{\lambda_{3}}^{2} + {\lambda_{1}}^{2}{\lambda_{3}}^{2}$
+
+$I_{3}={\lambda_{1}}^{2}{\lambda_{2}}^{2}{\lambda_{3}}^{2}$
+
 
 $\sigma_{\text{true uniax}} = 2 \left(\lambda^{2} -\dfrac{1}{\lambda}\right) \cdot \left(C_{10} + \dfrac{C_{01}}{\lambda}\right)$
 
