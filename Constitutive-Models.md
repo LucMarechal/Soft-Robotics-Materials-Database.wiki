@@ -2,6 +2,7 @@
 
 Hyperelastic material models often rely upon the strain energy density function _**W**_ formulated in terms of strain invariants. Under the assumption of an isotropic incompressible behavior of the material under uniaxial loading, the principal Cauchy stress constitutive models as a function of invariants yields:
 
+$W = C_{10}\left(I_{1}+3\right) + C_{01}\left(I_{2}-3\right)$
 
 $W = W(I_{1},I_{2},I_{3})$
 
