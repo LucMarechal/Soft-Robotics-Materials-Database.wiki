@@ -19,6 +19,8 @@ $W = C_{10}(I_{1}−3)$
 
 Where, $I_{1}$ is the first invariant of the right Cauchy-Green Tensor
 
+$C_{10} = \dfrac{1}{2}\mu$
+
 
 ### Principal Cauchy stress for uniaxial tension
 
