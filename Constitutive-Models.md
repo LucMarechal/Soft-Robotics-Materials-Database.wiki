@@ -34,19 +34,17 @@ The Neo-Hookean model is a simple model that is typically only accurate for stra
 
 ### Strain energy density function
 
-$W = C_{10}(I_{1}−3)+C_{01}(I_{2}−3)$
+$W = C_{10}(I_{1}-3)+C_{01}(I_{2}-3)+C_{20}(I_{1}-3)^{2}$
 
 Where, $I_{1}$ and $I_{2}$ are respectively the first and second invariants of the right Cauchy-Green Tensor
 
 
 ### Principal Cauchy stress for uniaxial tension
 
-$\sigma_{\text{true uniax}} = \mu \left(\lambda^{2} -\dfrac{1}{\lambda}\right)$
-
-$\sigma_{\text{eng uniax}} = \mu \left(\lambda - \dfrac{1}{\lambda^{2}}\right)$
+$\sigma_{\text{true uniax}} = 2\left(\lambda^{2} -\dfrac{1}{\lambda}\right)\left[C_{10} + \dfrac{C_{01}}{\lambda} + 2C_{20}\left(\lambda^{2} + \dfrac{2}{\lambda}-3\right)\right]$
 
 
-The Neo-Hookean model is a simple model that is typically only accurate for strains less than 20%.
+The Mooney-Rivlin material law is typically accurate for strains up to 100%
 
 
 ## Ogden Model
