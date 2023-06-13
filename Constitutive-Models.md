@@ -27,6 +27,8 @@ $\sigma_{\text{true uniax}}=\sum\limits_{p=1}^{N}{\mu_{p}}\left(\lambda^{\alpha_
 $\sigma_{\text{eng uniax}}=\sum\limits_{p=1}^{N}{\mu_{p}}\left(\lambda^{(\alpha_{p}-1)} - \lambda^{(-\frac{1}{2}\alpha_{p}-1)}\right)$
 
 
+For material stability, it is required that each material constant pair : $\alpha_{p}.\mu_{p} \ge 0$
+
 ### Python implementation
 
 ```python
