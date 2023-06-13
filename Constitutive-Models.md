@@ -19,7 +19,7 @@ $W = C_{10}(I_{1}−3)$
 
 Where, $I_{1}$ is the first invariant of the right Cauchy-Green Tensor
 
-$C_{10} = \dfrac{1}{2}\mu$
+With the initial shear modulus: $\mu = 2 C_{10} $
 
 
 ### Principal Cauchy stress for uniaxial tension
@@ -164,7 +164,7 @@ plt.show()
 <br/><br/> 
 ![equation](https://latex.codecogs.com/svg.latex?%5Csigma_%7Beng%5C%20uniax%7D%3D%202%5Cleft%28%5Clambda%20-%5Cdfrac%7B1%7D%7B%5Clambda%5E%7B2%7D%7D%5Cright%29%5Csum%5Climits_%7Bi%3D1%7D%5E%7Bn%7D%20i.C_%7Bi%7D%20%5Cleft%28I_%7B1%7D-3%5Cright%29%5E%7Bi-1%7D)
 
-$C_{1} = \dfrac{1}{2}\mu$
+With the initial shear modulus: $\mu = 2 C_{1}$
 
 ### Python implementation
 ```python
