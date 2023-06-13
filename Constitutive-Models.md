@@ -15,9 +15,9 @@ where, the Cauchy-Green invariants I<sub>1</sub> and I<sub>2</sub>, are in this 
 
 ### Strain energy density function
 
-$W=C_{10}(I_{1}−3)$
+$W = C_{10}(I_{1}−3)$
 
-Where, $I_{1}$ is the first invariants of the right Cauchy-Green Tensor
+Where, $I_{1}$ is the first invariant of the right Cauchy-Green Tensor
 
 
 ### Principal Cauchy stress for uniaxial tension
@@ -29,6 +29,24 @@ $\sigma_{\text{eng uniax}} = \mu \left(\lambda - \dfrac{1}{\lambda^{2}}\right)$
 
 The Neo-Hookean model is a simple model that is typically only accurate for strains less than 20%.
 
+
+## Mooney-Rivlin Model
+
+### Strain energy density function
+
+$W = C_{10}(I_{1}−3)+C_{01}(I_{2}−3)$
+
+Where, $I_{1}$ and $I_{2}$ are respectively the first and second invariants of the right Cauchy-Green Tensor
+
+
+### Principal Cauchy stress for uniaxial tension
+
+$\sigma_{\text{true uniax}} = \mu \left(\lambda^{2} -\dfrac{1}{\lambda}\right)$
+
+$\sigma_{\text{eng uniax}} = \mu \left(\lambda - \dfrac{1}{\lambda^{2}}\right)$
+
+
+The Neo-Hookean model is a simple model that is typically only accurate for strains less than 20%.
 
 
 ## Ogden Model
