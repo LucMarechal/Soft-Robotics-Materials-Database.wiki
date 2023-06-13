@@ -158,11 +158,13 @@ plt.show()
 
 ![equation](https://latex.codecogs.com/svg.latex?W%3D%202%5Cleft%28%5Clambda%20-%20%5Clambda%5E%7B-2%7D%5Cright%29%20%5Csum%5Climits_%7Bi%3D1%7D%5E%7Bn%7D%20i%20.%20C_%7Bi%7D%20%28I_%7B1%7D-3%29%5E%7Bi-1%7D)
 
-### Principal Cauchy stress
+### Principal Cauchy stress [3]:
 
 ![equation](https://latex.codecogs.com/svg.latex?%5Csigma_%7Btrue%5C%20uniax%7D%3D%202%5Cleft%28%5Clambda%5E%7B2%7D%20-%5Cdfrac%7B1%7D%7B%5Clambda%7D%5Cright%29%5Csum%5Climits_%7Bi%3D1%7D%5E%7Bn%7D%20i.C_%7Bi%7D%20%5Cleft%28I_%7B1%7D-3%5Cright%29%5E%7Bi-1%7D)
 <br/><br/> 
 ![equation](https://latex.codecogs.com/svg.latex?%5Csigma_%7Beng%5C%20uniax%7D%3D%202%5Cleft%28%5Clambda%20-%5Cdfrac%7B1%7D%7B%5Clambda%5E%7B2%7D%7D%5Cright%29%5Csum%5Climits_%7Bi%3D1%7D%5E%7Bn%7D%20i.C_%7Bi%7D%20%5Cleft%28I_%7B1%7D-3%5Cright%29%5E%7Bi-1%7D)
+
+$C_{1} = \dfrac{1}{2}\mu$
 
 ### Python implementation
 ```python
@@ -217,6 +219,8 @@ plt.show()
 [1] _Rivlin, R. S., Large elastic deformations of isotropic materials. IV. Further developments of the general theory, Philosophical Transactions of the Royal Society of London. Series A, Mathematical and Physical Sciences, 241(835), 1948. pp. 379–397._
 
 [2] _Ogden RW, Saccomandi G, Sgura I. Fitting hyperelastic models to experimental data. Computational Mechanics. 2004 nov;34(6):484–502._
+
+[3] _Yeoh, O. H., Some forms of the strain energy function for rubber, Rubber Chemistry and technology, Volume 66, Issue 5, November 1993, Pages 754-771._
 
 [3] _Martins PALS, Natal Jorge RM, Ferreira AJM. A Comparative Study of Several Material Models for Prediction of Hyperelastic Properties: Application to Silicone-Rubber and Soft Tissues. Strain. 2006;42(3):135–147._
 
