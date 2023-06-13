@@ -52,32 +52,40 @@ class Hyperelastic:
             alphaVec_names = ["α1","α2","α3"][0:self.order]
             self.param_names = np.append(muVec_names,alphaVec_names)
             self.fitting_method = 'trust-constr'
+        elif model == 'Yeoh':
+            self.initialGuessParam = np.array([0.1]*self.order)
+            self.nbparam = self.order
+            self.param_names = ["C1","C2","C3"][0:self.order]
+            self.fitting_method = 'lm'
+        else:
+            print("Error")
 
-def OgdenModel(self, parameters, Strain):
-    """Ogden hyperelastic model (incompressible material under uniaxial tension)"""
 
-    # parameter is a 1D array : [mu0,mu1,...,mun,alpha0,alpha1,...,alphan] 
-    muVec = parameters.reshape(2, self.order)[0]    # muVec is a 1D array : [mu0,mu1,...,mun]
-    alphaVec = parameters.reshape(2, self.order)[1] # muVec is a 1D array : [alpha0,alpha1,...,alphan]
+    def OgdenModel(self, parameters, Strain):
+        """Ogden hyperelastic model (incompressible material under uniaxial tension)"""
+                
+        # parameter is a 1D array : [mu0,mu1,...,mun,alpha0,alpha1,...,alphan] 
+        muVec = parameters[0:self.order]
+        alphaVec = parameters[self.order:]
+        
+        if self.data_type == 'True':
+            lambd = np.exp(Strain)       # lambd i.e lambda
+        elif self.data_type == 'Engineering':
+            lambd = 1 + Strain
+        else:
+            print("Data type error. Data is neither 'True' or 'Engineering'. ") 
+        
+        # broadcasting method to speed up computation
+        lambd = lambd[np.newaxis, :]
+        muVec = muVec[:self.order, np.newaxis]
+        alphaVec = alphaVec[:self.order, np.newaxis]
 
-    if self.data_type == 'True':
-        lambd = np.exp(Strain)   # lambd i.e lambda
-    elif self.data_type == 'Engineering':
-        lambd = 1 + Strain
-    else:
-        print("Data type error. Data is neither 'True' or 'Engineering'. ") 
+        if self.data_type == 'True':
+            Stress = np.sum(muVec*(lambd**alphaVec - 1/(lambd**(alphaVec/2))), axis=0)
+        elif self.data_type == 'Engineering':
+            Stress = np.sum((muVec*(lambd**alphaVec - 1/(lambd**(alphaVec/2)))/lambd), axis=0)
 
-    # broadcasting method to speed up computation
-    lambd = lambd[np.newaxis, :]
-    muVec = muVec[:self.order, np.newaxis]
-    alphaVec = alphaVec[:self.order, np.newaxis]
-
-    if self.data_type == 'True':
-        Stress = np.sum(2*muVec*(lambd**(alphaVec - 1) - lambd**(-((1/2)*alphaVec + 1))), axis=0)
-    elif self.data_type == 'Engineering':
-        Stress = np.sum((2*muVec*(lambd**(alphaVec - 1) - lambd**(-((1/2)*alphaVec + 1)))/lambd), axis=0)
-
-    return Stress
+        return Stress
 ```
 
 ### Example
