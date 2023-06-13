@@ -17,7 +17,7 @@ where, the Cauchy-Green invariants I<sub>1</sub> and I<sub>2</sub>, are in this 
 
 ![equation](http://latex.codecogs.com/svg.latex?W%3D%5Csum%5Climits_%7Bp%3D1%7D%5E%7Bn%7D%7B%5Cfrac%7B%5Cmu_%7Bp%7D%7D%7B%5Calpha_%7Bp%7D%7D%7D%5Cleft%5B%5Clambda%20_%7B1%7D%5E%7B%5Calpha_%7Bp%7D%7D+%5Clambda_%7B2%7D%5E%7B%5Calpha_%7Bp%7D%7D+%5Clambda_%7B3%7D%5E%7B%5Calpha_%7Bp%7D%7D-3%5Cright%5D)
 
-$W=\sum\limits_{p=1}^{n}{\frac{\mu_{p}}{\alpha_{p}}}\left[\lambda _{1}^{\alpha_{p}}+\lambda_{2}^{\alpha_{p}}+\lambda_{3}^{\alpha_{p}}-3\right]$
+$W=\lambda_{1}^{\alpha_{p}}+\lambda_{2}^{\alpha_{p}}$
 
 ### Principal Cauchy stress
 
