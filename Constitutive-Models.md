@@ -45,6 +45,8 @@ Where, $I_{1}$ and $I_{2}$ are respectively the first and second invariants of t
 
 $\sigma_{\text{true uniax}} = 2\left(\lambda^{2} -\dfrac{1}{\lambda}\right)\left[C_{10} + \dfrac{C_{01}}{\lambda} + 2C_{20}\left(\lambda^{2} + \dfrac{2}{\lambda}-3\right)\right]$
 
+With the initial shear modulus $\mu = 2\left(C_{01}+C_{10})\right)> 0$ 
+
 
 The Mooney-Rivlin material law is typically accurate for strains up to 100%
 
