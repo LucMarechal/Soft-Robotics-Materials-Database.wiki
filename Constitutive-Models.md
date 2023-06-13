@@ -19,7 +19,11 @@ where, the Cauchy-Green invariants I<sub>1</sub> and I<sub>2</sub>, are in this 
 
 $W=\sum\limits_{p=1}^{n}{\frac{\mu_{p}}{\alpha_{p}}}\left[\lambda_{1}^{\alpha_{p}}+\lambda_{2}^{\alpha_{p}}+\lambda_{3}^{\alpha_{p}}-3\right]$
 
-### Principal Cauchy stress
+### Principal Cauchy stress for uniaxial tension
+
+Under the assumption of an incompressible material under uniaxial tension :
+
+$\sigma_{true} = \sum_{p=1}^N\mu_{p} \left(\lambda^{\alpha_p} - \lambda^{-2\alpha_p}\right$
 
 ![equation](https://latex.codecogs.com/svg.latex?%5Csigma_%7Btrue%20%5C%20uniax%7D%3D%5Csum%5Climits_%7Bp%3D1%7D%5E%7Bn%7D2%5Cmu_%7Bp%7D%5Cleft%5B%5Clambda%5E%7B%28%5Calpha_%7Bp%7D-1%29%7D-%5Clambda%20%5E%7B-%28%5Cfrac%20%7B1%7D%7B2%7D%5Calpha%20_%7Bp%7D+1%29%7D%5Cright%5D)
 <br/><br/> 
