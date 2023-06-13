@@ -23,9 +23,9 @@ Under the assumption of an incompressible material under uniaxial tension :
 
 $\sigma_{\text{true uniax}}=\sum\limits_{p=1}^{N}{\mu_{p}}\left(\lambda^{\alpha_{p}} - \lambda^{-\frac{1}{2}\alpha_p}\right)$
 
-![equation](https://latex.codecogs.com/svg.latex?%5Csigma_%7Btrue%20%5C%20uniax%7D%3D%5Csum%5Climits_%7Bp%3D1%7D%5E%7Bn%7D2%5Cmu_%7Bp%7D%5Cleft%5B%5Clambda%5E%7B%28%5Calpha_%7Bp%7D-1%29%7D-%5Clambda%20%5E%7B-%28%5Cfrac%20%7B1%7D%7B2%7D%5Calpha%20_%7Bp%7D+1%29%7D%5Cright%5D)
-<br/><br/> 
-![equation](https://latex.codecogs.com/svg.latex?%5Csigma_%7Beng%20%5C%20uniax%7D%3D%5Csum%5Climits_%7Bp%3D1%7D%5E%7Bn%7D2%5Cmu_%7Bp%7D%5Cleft%5B%5Clambda%5E%7B%28%5Calpha_%7Bp%7D-2%29%7D-%5Clambda%20%5E%7B-%5Cfrac%20%7B1%7D%7B2%7D%5Calpha%20_%7Bp%7D%7D%5Cright%5D)
+
+$\sigma_{\text{eng uniax}}=\sum\limits_{p=1}^{N}{\mu_{p}}\left(\lambda^{\alpha_{p-1}} - \lambda^{-\frac{1}{2}\alpha_p-1}\right)$
+
 
 ### Python implementation
 
