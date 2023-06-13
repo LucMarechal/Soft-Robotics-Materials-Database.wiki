@@ -40,16 +40,18 @@ class Hyperelastic:
         self.order = order
         self.parameters = parameters
         self.param_names = []
-        self.data_type = data_type
+        self.data_type = data_type        
+        self.fitting_method = 'lm'
 
         if model == 'Ogden':
-            initialGuessMu = np.array([0.1]*self.order)
-            initialGuessAlpha = np.array([0.2]*self.order)
+            initialGuessMu = np.array([1.0]*self.order)
+            initialGuessAlpha = np.array([1.0]*self.order)
             self.initialGuessParam = np.append(initialGuessMu,initialGuessAlpha)
             self.nbparam = self.order*2
             muVec_names = ["µ1","µ2","µ3"][0:self.order]
             alphaVec_names = ["α1","α2","α3"][0:self.order]
             self.param_names = np.append(muVec_names,alphaVec_names)
+            self.fitting_method = 'trust-constr'
 
 def OgdenModel(self, parameters, Strain):
     """Ogden hyperelastic model (incompressible material under uniaxial tension)"""
