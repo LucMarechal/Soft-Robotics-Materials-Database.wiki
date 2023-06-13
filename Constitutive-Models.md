@@ -19,7 +19,7 @@ $W=\sum\limits_{p=1}^{n}{\frac{\mu_{p}}{\alpha_{p}}}\left[\lambda_{1}^{\alpha_{p
 
 ### Principal Cauchy stress for uniaxial tension
 
-Under the assumption of an incompressible material under uniaxial tension :
+Under the assumption of an incompressible material under uniaxial tension [3]:
 
 $\sigma_{\text{true uniax}}=\sum\limits_{p=1}^{N}{\mu_{p}}\left(\lambda^{\alpha_{p}} - \lambda^{-\frac{1}{2}\alpha_p}\right)$
 
@@ -27,7 +27,7 @@ $\sigma_{\text{true uniax}}=\sum\limits_{p=1}^{N}{\mu_{p}}\left(\lambda^{\alpha_
 $\sigma_{\text{eng uniax}}=\sum\limits_{p=1}^{N}{\mu_{p}}\left(\lambda^{(\alpha_{p}-1)} - \lambda^{(-\frac{1}{2}\alpha_{p}-1)}\right)$
 
 
-For material stability, it is required that each material constant pair : $\alpha_{p}.\mu_{p} \ge 0$
+For material stability, it is required that each material constant pair : $\alpha_{p}.\mu_{p} > 0$
 
 ### Python implementation
 
@@ -176,6 +176,6 @@ _Martins PALS, Natal Jorge RM, Ferreira AJM. A Comparative Study of Several Mate
 
 _Rackl  M. Material testing and hyperelastic material model curve fitting for Ogden, Polynomial and Yeoh models. In: ScilabTEC (7th International Scilab Users Confer ence). Paris; 2015._
 
-_Ogden RW, Saccomandi G, Sgura I. Fitting hyperelastic models to experimental data. Computational Mechanics. 2004 nov;34(6):484–502._
+[3]_Ogden RW, Saccomandi G, Sgura I. Fitting hyperelastic models to experimental data. Computational Mechanics. 2004 nov;34(6):484–502._
 
 _Bergström J. Elasticity/Hyperelasticity. In: Mechanics of Solid Polymers: Theory and Computational Modeling. William Andrew Publishing; 2015. p.209–307._
