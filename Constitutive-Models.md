@@ -41,7 +41,7 @@ $W = C_{10}(I_{1}-3)+C_{01}(I_{2}-3)+C_{20}(I_{1}-3)^{2}$
 Where, $I_{1}$ and $I_{2}$ are respectively the first and second invariants of the right Cauchy-Green Tensor
 
 
-### Principal Cauchy stress for uniaxial tension
+### Principal Cauchy stress for uniaxial tension [1]:
 
 $\sigma_{\text{true uniax}} = 2\left(\lambda^{2} -\dfrac{1}{\lambda}\right)\left[C_{10} + \dfrac{C_{01}}{\lambda} + 2C_{20}\left(\lambda^{2} + \dfrac{2}{\lambda}-3\right)\right]$
 
@@ -61,7 +61,7 @@ $W=\sum\limits_{p=1}^{n}{\frac{\mu_{p}}{\alpha_{p}}}\left[\lambda_{1}^{\alpha_{p
 
 ### Principal Cauchy stress for uniaxial tension
 
-Under the assumption of an incompressible material under uniaxial tension [3]:
+Under the assumption of an incompressible material under uniaxial tension [2]:
 
 $\sigma_{\text{true uniax}}=\sum\limits_{p=1}^{N}{\mu_{p}}\left(\lambda^{\alpha_{p}} - \lambda^{-\frac{1}{2}\alpha_p}\right)$
 
@@ -214,10 +214,12 @@ plt.show()
 
 ## Relevant references
 
-[1] _Martins PALS, Natal Jorge RM, Ferreira AJM. A Comparative Study of Several Material Models for Prediction of Hyperelastic Properties: Application to Silicone-Rubber and Soft Tissues. Strain. 2006;42(3):135–147._
+[1] _Rivlin, R. S., Large elastic deformations of isotropic materials. IV. Further developments of the general theory, Philosophical Transactions of the Royal Society of London. Series A, Mathematical and Physical Sciences, 241(835), 1948. pp. 379–397._
 
-[2] _Rackl  M. Material testing and hyperelastic material model curve fitting for Ogden, Polynomial and Yeoh models. In: ScilabTEC (7th International Scilab Users Confer ence). Paris; 2015._
+[2] _Ogden RW, Saccomandi G, Sgura I. Fitting hyperelastic models to experimental data. Computational Mechanics. 2004 nov;34(6):484–502._
 
-[3] _Ogden RW, Saccomandi G, Sgura I. Fitting hyperelastic models to experimental data. Computational Mechanics. 2004 nov;34(6):484–502._
+[3] _Martins PALS, Natal Jorge RM, Ferreira AJM. A Comparative Study of Several Material Models for Prediction of Hyperelastic Properties: Application to Silicone-Rubber and Soft Tissues. Strain. 2006;42(3):135–147._
 
-[4] _Bergström J. Elasticity/Hyperelasticity. In: Mechanics of Solid Polymers: Theory and Computational Modeling. William Andrew Publishing; 2015. p.209–307._
+[4] _Rackl  M. Material testing and hyperelastic material model curve fitting for Ogden, Polynomial and Yeoh models. In: ScilabTEC (7th International Scilab Users Confer ence). Paris; 2015._
+
+[5] _Bergström J. Elasticity/Hyperelasticity. In: Mechanics of Solid Polymers: Theory and Computational Modeling. William Andrew Publishing; 2015. p.209–307._
