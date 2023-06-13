@@ -11,6 +11,26 @@ where, the Cauchy-Green invariants I<sub>1</sub> and I<sub>2</sub>, are in this 
 ![equation](https://latex.codecogs.com/svg.latex?I_%7B1%7D%20%3D%20%5Clambda%5E%7B2%7D%20+%20%5Cdfrac%7B2%7D%7B%5Clambda%7D%20%24%2C%20%24I_%7B2%7D%20%3D%202%20%5Clambda%5E%7B2%7D%20+%20%5Cdfrac%7B1%7D%7B%5Clambda%5E%7B2%7D%7D%20%24%2C%20with%20%24%5Clambda%20%3D%20%5Cexp%28%5Cvarepsilon_%7B%5Ctext%7Btrue%20uniax%7D%7D%29)
 
 
+## Neo-Hookean Model
+
+### Strain energy density function
+
+$W=C_{10}(I_{1}−3)$
+
+Where, $I_{1}$ is the first invariants of the right Cauchy-Green Tensor
+
+
+### Principal Cauchy stress for uniaxial tension
+
+$\sigma_{\text{true uniax}} = \mu \left(\lambda^{2} -\dfrac{1}{\lambda}\right)$
+
+$\sigma_{\text{eng uniax}} = \mu \left(\lambda - \dfrac{1}{\lambda^{2}}\right)$
+
+
+The Neo-Hookean model is a simple model that is typically only accurate for strains less than 20%.
+
+
+
 ## Ogden Model
 
 ### Strain energy density function
