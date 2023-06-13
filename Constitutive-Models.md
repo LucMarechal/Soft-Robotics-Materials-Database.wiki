@@ -65,8 +65,8 @@ class Hyperelastic:
         """Ogden hyperelastic model (incompressible material under uniaxial tension)"""
                 
         # parameter is a 1D array : [mu0,mu1,...,mun,alpha0,alpha1,...,alphan] 
-        muVec = parameters[0:self.order]
-        alphaVec = parameters[self.order:]
+        muVec = parameters[0:self.order]  # [mu0,mu1,...,mun]
+        alphaVec = parameters[self.order:]  # [alpha0,alpha1,...,alphan] 
         
         if self.data_type == 'True':
             lambd = np.exp(Strain)       # lambd i.e lambda
