@@ -158,7 +158,7 @@ plt.show()
 
 ![equation](https://latex.codecogs.com/svg.latex?W%3D%202%5Cleft%28%5Clambda%20-%20%5Clambda%5E%7B-2%7D%5Cright%29%20%5Csum%5Climits_%7Bi%3D1%7D%5E%7Bn%7D%20i%20.%20C_%7Bi%7D%20%28I_%7B1%7D-3%29%5E%7Bi-1%7D)
 
-### Principal Cauchy stress [3]:
+### Principal Cauchy stress for uniaxial tension [3]:
 
 ![equation](https://latex.codecogs.com/svg.latex?%5Csigma_%7Btrue%5C%20uniax%7D%3D%202%5Cleft%28%5Clambda%5E%7B2%7D%20-%5Cdfrac%7B1%7D%7B%5Clambda%7D%5Cright%29%5Csum%5Climits_%7Bi%3D1%7D%5E%7Bn%7D%20i.C_%7Bi%7D%20%5Cleft%28I_%7B1%7D-3%5Cright%29%5E%7Bi-1%7D)
 <br/><br/> 
