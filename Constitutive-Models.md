@@ -24,7 +24,7 @@ Under the assumption of an incompressible material under uniaxial tension :
 $\sigma_{\text{true uniax}}=\sum\limits_{p=1}^{N}{\mu_{p}}\left(\lambda^{\alpha_{p}} - \lambda^{-\frac{1}{2}\alpha_p}\right)$
 
 
-$\sigma_{\text{eng uniax}}=\sum\limits_{p=1}^{N}{\mu_{p}}\left(\lambda^{\alpha_{p-1}} - \lambda^{-\frac{1}{2}\alpha_p-1}\right)$
+$\sigma_{\text{eng uniax}}=\sum\limits_{p=1}^{N}{\mu_{p}}\left(\lambda^{(\alpha_{p}-1)} - \lambda^{(-\frac{1}{2}\alpha_{p}-1)}\right)$
 
 
 ### Python implementation
