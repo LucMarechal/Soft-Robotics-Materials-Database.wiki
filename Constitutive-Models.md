@@ -159,6 +159,8 @@ $$J(x)=\left[\begin{array}{cccccc}
 0 & 0 & \alpha_3 & 0 & 0 & \mu_3 
 \end{array}\right]$$
 
+and linear combination of the Hessians:
+
 $$H(x, v)=\sum_{i=0}^1 v_i \nabla^2 c_i(x)=v_0\left[\begin{array}{ll}
 2 & 0 \\
 0 & 0
