@@ -68,7 +68,7 @@ def MooneyRivlinModel(cVec, Strain, order, data_type):
         Stress = 2*(lambd**2 - 1/lambd)*(C10 + C01/lambd + 2*C20*(lambd**2 + 2/lambd -3))
     elif data_type == 'Engineering':
         lambd = 1 + Strain
-        Stress = (2*(lambd**2 - 1/lambd)*(C10 + C01/lambd + 2*C20*(lambd**2 + 2/lambd -3)))/lambd
+        Stress = 2*(lambd - 1/lambd**2)*(C10 + C01/lambd + 2*C20*(lambd**2 + 2/lambd -3))
     else:
         print("Data type error. Data is neither 'True' or 'Engineering'. ")
 
