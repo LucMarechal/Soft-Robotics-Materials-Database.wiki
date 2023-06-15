@@ -159,6 +159,14 @@ $$J(x)=\left[\begin{array}{cccccc}
 0 & 0 & \alpha_3 & 0 & 0 & \mu_3 
 \end{array}\right]$$
 
+$$H(x, v)=\sum_{i=0}^1 v_i \nabla^2 c_i(x)=v_0\left[\begin{array}{ll}
+2 & 0 \\
+0 & 0
+\end{array}\right]+v_1\left[\begin{array}{ll}
+2 & 0 \\
+0 & 0
+\end{array}\right]$$
+
 is defined using a [NonlinearConstraint](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.NonlinearConstraint.html#scipy.optimize.NonlinearConstraint) object.
 
 ```python
