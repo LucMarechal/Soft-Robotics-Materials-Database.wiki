@@ -164,15 +164,16 @@ $$\left[\begin{array}{c}
 0 \\
 0
 \end{array}\right]
-\leq\left[\begin{array}{c}
-C_{01} \\
-C_{10}
-\end{array}\right]
+\leq
 \left[\begin{array}{cc}
 1 & 1 \\
 0 & 0
 \end{array}\right]
- \leq\left[\begin{array}{c}
+\left[\begin{array}{c}
+C_{01} \\
+C_{10}
+\end{array}\right]
+\leq\left[\begin{array}{c}
 +\infty  \\
 +\infty
 \end{array}\right]$$
