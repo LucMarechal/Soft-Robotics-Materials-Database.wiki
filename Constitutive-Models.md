@@ -158,7 +158,7 @@ class Hyperelastic:
 ### Defining Linear Constraints:
 The Mooney Rivlin model requires the following linear constraints for initial shear modulus: $\mu = 2\left(C_{01}+C_{10}\right)> 0$ 
 
-The constraints $ C_{01}+C_{10} > 0$  can be written in the linear constraint standard format:
+The constraints $C_{01}+C_{10} > 0$  can be written in the linear constraint standard format:
 
 $$\left[\begin{array}{c}
 0 \\
@@ -177,8 +177,14 @@ C_{10}
 +\infty
 \end{array}\right]$$
 
-
 and defined using a [LinearConstraint](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.LinearConstraint.html#scipy.optimize.LinearConstraint) object.
+
+
+```python
+from scipy.optimize import LinearConstraint
+linear_constraint = LinearConstraint([[1, 1], [0, 0]], [0, 0], [np.inf, np.inf])
+```
+
 
 
 ### Defining Non Linear Constraints:
