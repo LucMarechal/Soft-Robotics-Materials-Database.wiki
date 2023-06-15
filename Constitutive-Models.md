@@ -132,6 +132,19 @@ class Hyperelastic:
         return Stress
 ```
 
+
+### Defining Linear Constraints:
+The Ogden model requires the following non linear constraint for material stability : $\alpha_{p}.\mu_{p} > 0$
+We use the trust-region constrained method to deal with constrained minimization problems.
+The _minimize_ function from _scipy.optimize.minimize_ provides algorithms for constrained minimization, namely 'trust-constr'. The method 'trust-constr' requires the constraints to be defined as a sequence of objects LinearConstraint and NonlinearConstraint.
+
+The nonlinear constraint:
+
+with Jacobian matrix:
+
+
+is defined using a [NonlinearConstraint](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.NonlinearConstraint.html#scipy.optimize.NonlinearConstraint) object.
+
 ### Example
 ```python
 import numpy as np
