@@ -153,12 +153,26 @@ $$c(x)=\left[\begin{array}{c}
 with Jacobian matrix:
 
 $$J(x)=\left[\begin{array}{cccccc}
-\alpha_1 & 0 & \mu_1 & 0 & 0 \\
-0  & \alpha_2 & 0 & \mu_2 & 0  \\
+\alpha_1 & 0 & 0 & \mu_1 & 0 & 0\\
+0  & \alpha_2 & 0 & 0 & \mu_2 & 0 \\
 0 & 0 & \alpha_3 & 0 & 0 & \mu_3 
 \end{array}\right]$$
 
 is defined using a [NonlinearConstraint](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.NonlinearConstraint.html#scipy.optimize.NonlinearConstraint) object.
+
+```python
+# x = [mu1, mu2, mu3, alpha1, alpha2, alpha3]
+def cons_f(x):
+    return [x[0]*x[3], x[1]*x[4], x[2]*x[5]]
+
+def cons_J(x):
+    return [[x[3], 0, 0, x[0], 0, 0], [0, x[4], 0, 0, x[1], 0], [0, 0, x[5], 0, 0, x[2]]]
+
+from scipy.optimize import NonlinearConstraint
+nonlinear_constraint = NonlinearConstraint(cons_f, 0, np.inf, jac=cons_J, hess=cons_H)
+```
+
+
 
 ### Example
 ```python
