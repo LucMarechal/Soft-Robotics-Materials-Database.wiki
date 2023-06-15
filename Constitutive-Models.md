@@ -8,7 +8,7 @@ $\sigma_{\text{eng uniax}} = 2 \left(\lambda -\dfrac{1}{\lambda^{2}}\right) \cdo
 
 where, the Cauchy-Green invariants I<sub>1</sub> and I<sub>2</sub>, are in this particular case a function of the stretch lambda:
 
-$I_{1} = \lambda^{2} + \dfrac{2}{\lambda}$, $I_{2} = 2\lambda + \dfrac{1}{\lambda^{2}}$, 
+$I_{1} = \lambda^{2} + \dfrac{2}{\lambda}$, $I_{2} = 2\lambda + \dfrac{1}{\lambda^{2}}$, with $\lambda=exp(\epsilon_{\text{true uniax}})$
 
 For the case of an incompressible Mooney–Rivlin material under uniaxial elongation, $\lambda_{1} = \lambda$,  $\lambda_{2}=\lambda_{3}=1/{\sqrt{\lambda}}$
 
