@@ -56,7 +56,8 @@ The Mooney-Rivlin material law is typically accurate for strains up to 100%
 ```python
 def MooneyRivlinModel(cVec, Strain, order, data_type):
     """Mooney Rivlin hyperelastic model (incompressible material under uniaxial tension)"""
-        
+    
+    # cVec = [C10,C01,C20]
     cVec = np.append(cVec, np.zeros(3-order) ) #To ensure CXX is zero if unsed
     C10 = cVec[0]
     C01 = cVec[1]
