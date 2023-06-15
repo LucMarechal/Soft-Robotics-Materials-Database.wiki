@@ -140,7 +140,10 @@ The [minimize](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimi
 
 The nonlinear constraint:
 
-$$c(x)=\left[\begin{array}{c}
+$c(x)=\left[\begin{array}{c}x_0^2+x_1 \\ x_0^2-x_1\end{array}\right] \leq\left[\begin{array}{l}1 \\ 1\end{array}\right]$
+$J(x)=\left[\begin{array}{cc}2 x_0 & 1 \\ 2 x_0 & -1\end{array}\right]$
+
+$c(x)=\left[\begin{array}{c}
 \mu_1 . \alpha_1 \\
 \mu_2 . \alpha_2 \\
 \mu_3 . \alpha_3 \\
@@ -148,7 +151,7 @@ $$c(x)=\left[\begin{array}{c}
 0 \\
 0 \\
 0
-\end{array}\right]\\$$
+\end{array}\right]$\\
 
 with Jacobian matrix:
 
