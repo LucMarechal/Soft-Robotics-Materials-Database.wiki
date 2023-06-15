@@ -140,15 +140,6 @@ The [minimize](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimi
 
 The nonlinear constraint:
 
-$$X = \begin{bmatrix}1 & x_{1}\\
-1 & x_{2}\\
-1 & x_{3}
-\end{bmatrix}$$
-
-$$c(x)=\left[\begin{array}{c}x_0^2+x_1 \\ x_0^2-x_1\end{array}\right] \leq\left[\begin{array}{l}1 \\ 1\end{array}\right]$$
-
-$$J(x)=\left[\begin{array}{cc}2 x_0 & 1 \\ 2 x_0 & -1\end{array}\right]$$
-
 $$c(x)=\left[\begin{array}{c}
 \mu_1 . \alpha_1 \\
 \mu_2 . \alpha_2 \\
@@ -161,9 +152,10 @@ $$c(x)=\left[\begin{array}{c}
 
 with Jacobian matrix:
 
-$$J(x)=\left[\begin{array}{cc}
-2 x_0 & 1 \\
-2 x_0 & -1
+$$J(x)=\left[\begin{array}{cccccc}
+\alpha_1 & 0 & \mu_1 & 0 & 0 \\
+0  & \alpha_2 & 0 & \mu_2 & 0  \\
+0 & 0 & \alpha_3 & 0 & 0 & \mu_3 
 \end{array}\right]$$
 
 is defined using a [NonlinearConstraint](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.NonlinearConstraint.html#scipy.optimize.NonlinearConstraint) object.
