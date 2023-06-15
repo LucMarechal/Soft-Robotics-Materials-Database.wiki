@@ -40,7 +40,6 @@ $W = C_{10}(I_{1}-3)+C_{01}(I_{2}-3)+C_{20}(I_{1}-3)^{2}$
 
 Where, $I_{1}$ and $I_{2}$ are respectively the first and second invariants of the right Cauchy-Green Tensor
 
-
 ### Principal Cauchy stress for uniaxial tension [1]:
 
 $\sigma_{\text{true uniax}} = 2\left(\lambda^{2} -\dfrac{1}{\lambda}\right)\left[C_{10} + \dfrac{C_{01}}{\lambda} + 2C_{20}\left(\lambda^{2} + \dfrac{2}{\lambda}-3\right)\right]$
@@ -52,6 +51,28 @@ With the initial shear modulus: $\mu = 2\left(C_{01}+C_{10}\right)> 0$
 
 The Mooney-Rivlin material law is typically accurate for strains up to 100%
 
+#### Python implementation
+
+```python
+def MooneyRivlinModel(cVec, Strain, order, data_type):
+    """Mooney Rivlin hyperelastic model (incompressible material under uniaxial tension)"""
+        
+    cVec = np.append(cVec, np.zeros(3-order) ) #To ensure CXX is zero if unsed
+    C10 = cVec[0]
+    C01 = cVec[1]
+    C20 = cVec[2]
+
+    if data_type == 'True':
+        lambd = np.exp(Strain)       # lambd i.e lambda
+        Stress = 2*(lambd**2 - 1/lambd)*(C10 + C01/lambd + 2*C20*(lambd**2 + 2/lambd -3))
+    elif data_type == 'Engineering':
+        lambd = 1 + Strain
+        Stress = (2*(lambd**2 - 1/lambd)*(C10 + C01/lambd + 2*C20*(lambd**2 + 2/lambd -3)))/lambd
+    else:
+        print("Data type error. Data is neither 'True' or 'Engineering'. ")
+
+    return Stress
+```
 
 ## Ogden Model
 
