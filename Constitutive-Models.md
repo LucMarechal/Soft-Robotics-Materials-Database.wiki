@@ -155,6 +155,32 @@ class Hyperelastic:
 ```
 
 
+### Defining Linear Constraints:
+The Mooney Rivlin model requires the following linear constraints for initial shear modulus: $\mu = 2\left(C_{01}+C_{10}\right)> 0$ 
+
+The constraints $ C_{01}+C_{10} > 0$  can be written in the linear constraint standard format:
+
+$$\left[\begin{array}{c}
+0 \\
+0
+\end{array}\right]
+\leq\left[\begin{array}{c}
+C_{01} \\
+C_{10}
+\end{array}\right]
+\left[\begin{array}{cc}
+1 & 1 \\
+0 & 0
+\end{array}\right]
+ \leq\left[\begin{array}{c}
++\infty  \\
++\infty
+\end{array}\right]$$
+
+
+and defined using a [LinearConstraint](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.LinearConstraint.html#scipy.optimize.LinearConstraint) object.
+
+
 ### Defining Non Linear Constraints:
 The Ogden model requires the following non linear constraints for material stability : $\alpha_{p}.\mu_{p} > 0$
 
